@@ -2,845 +2,2579 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Rislan Mohamed | Portfolio</title>
-
-  <!-- Performance: Preconnect to external CDNs so DNS + TLS are resolved before scripts load -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link rel="preconnect" href="https://unpkg.com" crossorigin>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>RISLAN | Associate Software Engineer &amp; AI/ML Portfolio</title>
   <meta name="description"
-    content="Associate Software Engineer specializing in AI/ML, full-stack development, and cybersecurity.">
+    content="Rislan Mohamed — Associate Software Engineer specializing in AI/ML, Data Science, Full-Stack Development, IoT, and Cybersecurity." />
   <meta name="keywords"
-    content="Rislan Mohamed, Software Engineer, AI Engineer, Machine Learning, Python, TensorFlow, Java, Spring Boot, IoT, ESP32, Figma, UI/UX, Kali Linux, Cybersecurity, Data Science, Goldsmiths, Sri Lanka">
-  <meta name="author" content="Rislan Mohamed">
-  <meta name="theme-color" content="#090909">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    content="Rislan Mohamed, Software Engineer, AI Engineer, Machine Learning, Data Science, Business Intelligence, Python, TensorFlow, Java, Spring Boot, IoT, ESP32, Cybersecurity, Sri Lanka" />
+  <meta name="author" content="Rislan Mohamed" />
+  <meta name="theme-color" content="#141414" />
 
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://rislan-mohamed.com/">
-  <meta property="og:title" content="Rislan Mohamed · Associate Software Engineer & AI/ML Specialist">
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RISLAN MOHAMED | Netflix-Style AI &amp; Software Engineering Portfolio" />
   <meta property="og:description"
-    content="Associate Software Engineer with expertise in AI/ML, full-stack development, and cybersecurity.">
-  <meta property="og:image" content="https://rislan-mohamed.com/og-image.jpg">
+    content="Associate Software Engineer, AI/ML Developer &amp; BSc (Hons) AI &amp; Data Science student." />
+  <meta property="og:image" content="assets/ri.png" />
 
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rislan Mohamed · Associate Software Engineer & AI/ML Specialist">
-  <meta name="twitter:description"
-    content="Associate Software Engineer specializing in AI/ML, full-stack development, and cybersecurity">
+  <link rel="icon" type="image/png" href="profile.png" />
+  <link rel="apple-touch-icon" href="profile.png" />
 
-  <link rel="icon" type="image/png" href="profile.png">
-  <link rel="apple-touch-icon" href="profile.png">
+  <!-- Google Fonts: Bebas Neue (Display) & Inter (UI/Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
 
-  <!-- FontAwesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & RESET
+       ========================================================================== */
+    :root {
+      --bg-primary: #141414;
+      --bg-elevated: #181818;
+      --bg-card: #1f1f1f;
+      --accent-red: #E50914;
+      --accent-red-hover: #f40612;
+      --text-primary: #ffffff;
+      --text-secondary: #b3b3b3;
+      --text-muted: #808080;
+      --border-subtle: rgba(255, 255, 255, 0.12);
+      --font-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --nav-height: 68px;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-  <!-- Custom Styles -->
-  <link rel="stylesheet" href="styles.css">
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Rislan Mohamed",
-    "jobTitle": "Associate Software Engineer",
-    "url": "https://rislan-mohamed.com",
-    "sameAs": ["https://linkedin.com/in/rislan-mohamed", "https://github.com/RISLAN-MOH-TM"],
-    "address": { "@type": "PostalAddress", "addressLocality": "Addalaichchenai", "addressRegion": "Eastern Province", "addressCountry": "LK" },
-    "alumniOf": [
-      { "@type": "EducationalOrganization", "name": "Goldsmiths, University of London" },
-      { "@type": "EducationalOrganization", "name": "Pearson College London - BCAS Campus" }
-    ],
-    "knowsAbout": ["Python","Java","Spring Boot","PHP","JavaScript","TensorFlow","Deep Learning","Machine Learning","IoT","ESP32","Arduino","Figma","UI/UX","Kali Linux","Cybersecurity","MySQL","Data Science","Data Analytics","Power BI","Web Development"]
-  }
-  </script>
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.55;
+      overflow-x: clip;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--text-primary);
+      outline-offset: 3px;
+    }
+
+    /* ==========================================================================
+       2. TOP NAVBAR
+       ========================================================================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: calc(var(--nav-height) + env(safe-area-inset-top, 0px));
+      padding: env(safe-area-inset-top, 0px) max(4%, env(safe-area-inset-right, 0px)) 0 max(4%, env(safe-area-inset-left, 0px));
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0) 100%);
+      transform: translate3d(0, 0, 0);
+      will-change: transform;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .navbar.is-scrolled {
+      background: rgba(11, 11, 11, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.65);
+    }
+
+    .navbar.is-hidden {
+      transform: translate3d(0, -110%, 0);
+      pointer-events: none;
+    }
+
+    .navbar:focus-within {
+      transform: translate3d(0, 0, 0);
+      pointer-events: auto;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+    }
+
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+      color: var(--accent-red);
+      line-height: 1;
+      text-shadow: 0 2px 14px rgba(229, 9, 20, 0.35);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #e5e5e5;
+      transition: color var(--transition-fast);
+      position: relative;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text-primary);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 2px;
+      background: var(--accent-red);
+      transform: scaleX(0);
+      transition: transform var(--transition-fast);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .nav-cv-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.48rem 1rem;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: background var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .nav-cv-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: var(--text-primary);
+    }
+
+    .hamburger {
+      display: none;
+      width: 36px;
+      height: 36px;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      top: calc(var(--nav-height) + env(safe-area-inset-top, 0px));
+      left: 0;
+      right: 0;
+      max-height: calc(100dvh - var(--nav-height));
+      overflow-y: auto;
+      background: rgba(14, 14, 14, 0.98);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 1.25rem 5%;
+      display: none;
+      flex-direction: column;
+      gap: 0.9rem;
+      z-index: 999;
+    }
+
+    .mobile-drawer.is-open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    @media (max-width: 860px) {
+
+      .nav-links,
+      .nav-cv-btn {
+        display: none;
+      }
+
+      .hamburger {
+        display: inline-flex;
+      }
+    }
+
+    /* ==========================================================================
+       3. HERO BILLBOARD
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: flex-end;
+      padding: calc(var(--nav-height) + 3rem) 4% 6.5rem;
+      overflow: hidden;
+      background-color: #0b0b0b;
+    }
+
+    .hero-backdrop {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-backdrop img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      filter: brightness(0.68) contrast(1.06) saturate(1.08);
+      transform: scale(1.03);
+      transition: transform 8s ease-out;
+    }
+
+    .hero:hover .hero-backdrop img {
+      transform: scale(1.06);
+    }
+
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(90deg, rgba(20, 20, 20, 0.96) 0%, rgba(20, 20, 20, 0.72) 45%, rgba(20, 20, 20, 0.18) 100%),
+        linear-gradient(180deg, rgba(20, 20, 20, 0.45) 0%, rgba(20, 20, 20, 0.1) 45%, #141414 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.05rem;
+    }
+
+    .hero-series-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .hero-n-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      background: var(--accent-red);
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      letter-spacing: 0;
+      border-radius: 2px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(3.4rem, 8.5vw, 6.2rem);
+      line-height: 0.92;
+      letter-spacing: 0.03em;
+      color: var(--text-primary);
+      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.75);
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .match-score {
+      color: #46d369;
+      font-weight: 700;
+    }
+
+    .meta-pill {
+      padding: 0.15rem 0.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 3px;
+      font-size: 0.76rem;
+      color: #e5e5e5;
+    }
+
+    .hero-pitch {
+      font-size: clamp(0.98rem, 1.5vw, 1.14rem);
+      color: #e5e5e5;
+      max-width: 620px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+      margin-top: 0.4rem;
+    }
+
+    .btn-play {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.8rem 1.75rem;
+      border-radius: var(--radius-sm);
+      background: #ffffff;
+      color: #141414;
+      font-size: 1rem;
+      font-weight: 700;
+      transition: background var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .btn-play:hover {
+      background: rgba(255, 255, 255, 0.82);
+      transform: translateY(-1px);
+    }
+
+    .btn-info {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.8rem 1.65rem;
+      border-radius: var(--radius-sm);
+      background: rgba(109, 109, 110, 0.72);
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 600;
+      backdrop-filter: blur(6px);
+      transition: background var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .btn-info:hover {
+      background: rgba(109, 109, 110, 0.5);
+      transform: translateY(-1px);
+    }
+
+    .btn-accent-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.8rem 1.25rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(229, 9, 20, 0.7);
+      background: rgba(229, 9, 20, 0.14);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: background var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .btn-accent-outline:hover {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+    }
+
+    .hero-portrait-chip {
+      position: absolute;
+      right: 4%;
+      bottom: 6.5rem;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.65rem 1rem 0.65rem 0.65rem;
+      border-radius: var(--radius-md);
+      background: rgba(20, 20, 20, 0.82);
+      border: 1px solid rgba(229, 9, 20, 0.45);
+      backdrop-filter: blur(10px);
+      max-width: 310px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-portrait-chip img {
+      width: 54px;
+      height: 54px;
+      border-radius: var(--radius-sm);
+      object-fit: cover;
+      border: 1px solid rgba(229, 9, 20, 0.6);
+    }
+
+    .chip-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-red);
+      font-weight: 700;
+    }
+
+    .chip-text {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    @media (max-width: 960px) {
+      .hero {
+        min-height: 82vh;
+        padding-bottom: 4.5rem;
+      }
+
+      .hero-portrait-chip {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       4. CONTENT ROWS & HORIZONTAL CAROUSELS
+       ========================================================================== */
+    .main-catalog {
+      position: relative;
+      z-index: 5;
+      margin-top: -3.25rem;
+      padding-bottom: 4rem;
+    }
+
+    .row-section {
+      padding: 1.4rem 0 1.8rem;
+      position: relative;
+    }
+
+    .row-header {
+      padding: 0 4%;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .row-title-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .row-title {
+      font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #f3f3f3;
+    }
+
+    .row-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 3px;
+      background: rgba(229, 9, 20, 0.16);
+      border: 1px solid rgba(229, 9, 20, 0.5);
+      color: #ff6b72;
+    }
+
+    .row-subtitle {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .carousel-shell {
+      position: relative;
+    }
+
+    .carousel-track {
+      display: flex;
+      gap: 0.85rem;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scroll-snap-type: x proximity;
+      padding: 1.1rem 4% 1.6rem;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .carousel-arrow {
+      position: absolute;
+      top: 1.1rem;
+      bottom: 1.6rem;
+      width: 48px;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(20, 20, 20, 0.72);
+      color: #fff;
+      opacity: 0;
+      transition: opacity var(--transition-fast), background var(--transition-fast);
+      backdrop-filter: blur(4px);
+    }
+
+    .carousel-shell:hover .carousel-arrow,
+    .carousel-arrow:focus-visible {
+      opacity: 1;
+    }
+
+    .carousel-arrow:hover {
+      background: rgba(20, 20, 20, 0.94);
+    }
+
+    .carousel-arrow.prev {
+      left: 0;
+      border-top-right-radius: var(--radius-sm);
+      border-bottom-right-radius: var(--radius-sm);
+    }
+
+    .carousel-arrow.next {
+      right: 0;
+      border-top-left-radius: var(--radius-sm);
+      border-bottom-left-radius: var(--radius-sm);
+    }
+
+    @media (hover: none) {
+      .carousel-arrow {
+        opacity: 0.85;
+        width: 36px;
+      }
+    }
+
+    /* ==========================================================================
+       5. NETFLIX CARDS (HOVER SCALE + PREVIEW + TAGS + VIEW BUTTON)
+       ========================================================================== */
+    .nf-card {
+      flex: 0 0 300px;
+      scroll-snap-align: start;
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color var(--transition-smooth), z-index 0s;
+      cursor: pointer;
+    }
+
+    .nf-card:hover,
+    .nf-card:focus-within {
+      transform: scale(1.06) translateY(-6px);
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(229, 9, 20, 0.55);
+      border-color: rgba(229, 9, 20, 0.65);
+      z-index: 15;
+    }
+
+    @media (max-width: 640px) {
+      .nf-card {
+        flex: 0 0 265px;
+      }
+
+      .nf-card:hover {
+        transform: scale(1.02);
+      }
+    }
+
+    .card-media {
+      position: relative;
+      height: 164px;
+      overflow: hidden;
+      background: #0e0e0e;
+    }
+
+    .card-art {
+      width: 100%;
+      height: 100%;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .card-art::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.08) 0%, rgba(20, 20, 20, 0.92) 100%);
+      pointer-events: none;
+    }
+
+    .card-art>* {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.22rem 0.5rem;
+      border-radius: 3px;
+      background: rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      width: fit-content;
+      color: #f0f0f0;
+    }
+
+    .card-kicker.is-red {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #fff;
+    }
+
+    .card-art-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.02;
+      letter-spacing: 0.03em;
+      color: #fff;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    }
+
+    .card-body {
+      padding: 0.95rem 1rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    .card-desc {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: auto;
+    }
+
+    .tag-pill {
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 0.18rem 0.48rem;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.07);
+      color: #d4d4d4;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .card-footer-action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.55rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      opacity: 0.88;
+      transition: opacity var(--transition-fast);
+    }
+
+    .nf-card:hover .card-footer-action {
+      opacity: 1;
+    }
+
+    .btn-view-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #fff;
+      background: var(--accent-red);
+      padding: 0.38rem 0.78rem;
+      border-radius: 3px;
+      transition: background var(--transition-fast);
+    }
+
+    .btn-view-card:hover {
+      background: var(--accent-red-hover);
+    }
+
+    .card-meta-note {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Progress Bar for "Continue Watching" */
+    .progress-wrap {
+      padding: 0 1rem 0.1rem;
+      background: var(--bg-card);
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.3rem;
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.16);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: var(--accent-red);
+      border-radius: 99px;
+    }
+
+    /* ==========================================================================
+       6. EDUCATION & RECENTLY FOLLOWING PROJECT SPOTLIGHT
+       ========================================================================== */
+    .spotlight-section {
+      padding: 1.8rem 4% 2.4rem;
+    }
+
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .spotlight-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .spotlight-card {
+      background: linear-gradient(145deg, #1d1d1d 0%, #151515 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      transition: border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .spotlight-card.is-featured-following {
+      border-color: rgba(229, 9, 20, 0.45);
+      background: radial-gradient(circle at top right, rgba(229, 9, 20, 0.14), transparent 55%), #181818;
+    }
+
+    .spotlight-card:hover {
+      border-color: rgba(229, 9, 20, 0.65);
+    }
+
+    .edu-item {
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .edu-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .edu-degree {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-inst {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.5rem;
+    }
+
+    .following-list {
+      list-style: none;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .following-list li {
+      position: relative;
+      padding-left: 1.15rem;
+    }
+
+    .following-list li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--accent-red);
+      font-weight: 700;
+    }
+
+    /* ==========================================================================
+       7. TOP 10 SKILLS (OUTLINED NUMBERS 1-10)
+       ========================================================================== */
+    .top10-card {
+      flex: 0 0 285px;
+      scroll-snap-align: start;
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+      padding-left: 56px;
+      cursor: pointer;
+      transition: transform var(--transition-smooth);
+    }
+
+    .top10-card:hover {
+      transform: scale(1.05);
+      z-index: 12;
+    }
+
+    .top10-rank {
+      position: absolute;
+      left: -4px;
+      bottom: -14px;
+      font-family: var(--font-display);
+      font-size: 8.2rem;
+      line-height: 0.8;
+      color: #141414;
+      -webkit-text-stroke: 3px #6b6b6b;
+      user-select: none;
+      pointer-events: none;
+      z-index: 1;
+      transition: -webkit-text-stroke-color var(--transition-fast);
+    }
+
+    .top10-card:hover .top10-rank {
+      -webkit-text-stroke-color: var(--accent-red);
+    }
+
+    .top10-box {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      min-height: 175px;
+      background: linear-gradient(155deg, #242424 0%, #171717 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.55);
+    }
+
+    .top10-card:hover .top10-box {
+      border-color: rgba(229, 9, 20, 0.65);
+    }
+
+    .top10-box h3 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .top10-box p {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    /* ==========================================================================
+       8. CRITICS' REVIEWS (TESTIMONIALS)
+       ========================================================================== */
+    .review-card {
+      flex: 0 0 330px;
+      scroll-snap-align: start;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(229, 9, 20, 0.5);
+    }
+
+    .review-quote {
+      font-size: 0.88rem;
+      color: #e2e2e2;
+      line-height: 1.55;
+    }
+
+    .review-author {
+      margin-top: auto;
+      padding-top: 0.7rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 0.86rem;
+    }
+
+    .review-author span {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       9. CONTACT CTA & NETFLIX FOOTER
+       ========================================================================== */
+    .cta-banner {
+      margin: 2rem 4% 2.5rem;
+      padding: clamp(2rem, 5vw, 3.5rem);
+      border-radius: var(--radius-lg);
+      background:
+        linear-gradient(125deg, rgba(229, 9, 20, 0.24) 0%, rgba(20, 20, 20, 0.92) 55%),
+        #181818;
+      border: 1px solid rgba(229, 9, 20, 0.35);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.75rem;
+    }
+
+    .cta-copy h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.55rem;
+    }
+
+    .cta-copy p {
+      color: var(--text-secondary);
+      max-width: 560px;
+      font-size: 0.96rem;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nf-footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 3rem 4% 3.5rem;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .footer-top-note {
+      margin-bottom: 1.5rem;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .footer-top-note a {
+      color: var(--text-primary);
+      text-decoration: underline;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(140px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (max-width: 720px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-col a {
+      color: var(--text-muted);
+      transition: color var(--transition-fast);
+      width: fit-content;
+    }
+
+    .footer-col a:hover {
+      color: var(--text-primary);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .service-code-btn {
+      border: 1px solid var(--text-muted);
+      padding: 0.35rem 0.7rem;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       10. NETFLIX DETAIL MODAL & SHOWREEL MODAL
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1500;
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 2.5rem 1rem;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 860px;
+      background: #181818;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.85);
+      position: relative;
+      animation: scaleIn 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      z-index: 10;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(20, 20, 20, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #fff;
+      font-size: 1.25rem;
+      display: grid;
+      place-items: center;
+      transition: background var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .modal-close:hover {
+      background: var(--accent-red);
+      transform: scale(1.06);
+    }
+
+    .modal-banner {
+      position: relative;
+      min-height: 250px;
+      padding: 2.2rem 2rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .modal-banner::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20, 20, 20, 0.28) 0%, rgba(24, 24, 24, 0.88) 70%, #181818 100%);
+    }
+
+    .modal-banner-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .modal-banner-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 0.98;
+      margin: 0.5rem 0;
+    }
+
+    .modal-content {
+      padding: 0.5rem 2rem 2.2rem;
+      display: grid;
+      gap: 1.4rem;
+    }
+
+    .modal-two-col {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 700px) {
+      .modal-two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-banner {
+        padding: 1.6rem 1.25rem 1.25rem;
+      }
+
+      .modal-content {
+        padding: 0.5rem 1.25rem 1.6rem;
+      }
+    }
+
+    .modal-block-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .modal-screenshots {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+
+    .screenshot-slot {
+      border-radius: var(--radius-md);
+      border: 1px dashed rgba(255, 255, 255, 0.22);
+      background: #121212;
+      min-height: 110px;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      gap: 0.35rem;
+    }
+
+    .modal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .showreel-box {
+      background: #0e0e0e;
+      border: 1px solid rgba(229, 9, 20, 0.35);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .showreel-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .highlight-tile {
+      background: #191919;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem;
+    }
+
+    .highlight-tile strong {
+      display: block;
+      color: var(--accent-red);
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.1;
+    }
+
+    .highlight-tile span {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes scaleIn {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <!-- Page Loader -->
-  <div class="page-loader" id="pageLoader">
-    <div class="loader-ring"></div>
-  </div>
-
-  <!-- Noise Overlay -->
-  <div class="noise-overlay"></div>
-
-
-
-  <!-- Navigation -->
-  <nav class="nav-container">
-    <a href="#" class="nav-logo">RISLAN</a>
-    <ul class="nav-links">
-      <li><a href="#about" class="magnetic" data-cursor="hover">About</a></li>
-      <li><a href="#skills" class="magnetic" data-cursor="hover">Skills</a></li>
-      <li><a href="#experience" class="magnetic" data-cursor="hover">Experience</a></li>
-      <li><a href="#projects" class="magnetic" data-cursor="hover">Projects</a></li>
-      <li><a href="#contact" class="magnetic" data-cursor="hover">Contact</a></li>
-    </ul>
-    <a href="assets/Rislan_Mohamed_CV.pdf" class="nav-cta magnetic" data-cursor="hover" download>Download CV</a>
-    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-
-  <!-- Mobile Nav Overlay -->
-  <div class="mobile-nav-overlay" id="mobileNav">
-    <ul class="mobile-nav-links">
-      <li><a href="#about" id="mobileNavAbout">About</a></li>
-      <li><a href="#skills" id="mobileNavSkills">Skills</a></li>
-      <li><a href="#experience" id="mobileNavExperience">Experience</a></li>
-      <li><a href="#projects" id="mobileNavProjects">Projects</a></li>
-      <li><a href="#contact" id="mobileNavContact">Contact</a></li>
-    </ul>
-    <a href="assets/Rislan_Mohamed_CV.pdf" class="btn-primary" style="margin-top:2rem;" download>Download CV</a>
-    <div class="mobile-social-links">
-      <a href="https://linkedin.com/in/rislan-mohamed" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="https://github.com/RISLAN-MOH-TM" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-      <a href="mailto:contact@rislan.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-      <a href="https://wa.me/94754642013" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <!-- ========================================================================
+       1. TOP NAVBAR
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-left">
+      <a href="#home" class="nav-logo" aria-label="Rislan Mohamed Home">RISLAN</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
 
-  <!-- Social Bar -->
-  <div class="social-bar" id="socialBar">
-    <div class="social-links-bar" id="socialLinks">
-      <a href="https://linkedin.com/in/rislan-mohamed" target="_blank" data-cursor="hover"><i
-          class="fa-brands fa-linkedin-in"></i></a>
-      <a href="https://github.com/RISLAN-MOH-TM" target="_blank" data-cursor="hover"><i
-          class="fa-brands fa-github"></i></a>
-      <a href="mailto:contact@rislan.com" data-cursor="hover"><i class="fa-solid fa-envelope"></i></a>
-      <a href="https://wa.me/94754642013" target="_blank" data-cursor="hover"><i class="fa-brands fa-whatsapp"></i></a>
+    <div class="nav-right">
+      <a href="assets/Rislan_Mohamed_CV.pdf" class="nav-cv-btn" download>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        Download CV
+      </a>
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open mobile menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
     </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="assets/Rislan_Mohamed_CV.pdf" download>Download CV (PDF)</a>
   </div>
 
+  <!-- ========================================================================
+       2. HERO BILLBOARD
+       ======================================================================== -->
   <main>
-    <!-- HERO SECTION -->
     <section class="hero" id="home">
-      <div class="hero-bg-text gs-reveal">RISLAN</div>
-      <div class="hero-glow"></div>
+      <div class="hero-backdrop">
+        <img src="assets/ri.png" alt="Rislan Mohamed in his AI, Cybersecurity, and Software Engineering workspace" />
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
 
-      <div class="hero-content">
-        <div class="hero-image-wrapper gs-reveal-up">
-          <img src="profile.png" alt="Rislan Mohamed" class="hero-image">
+      <div class="hero-inner">
+        <div class="hero-series-badge">
+          <span class="hero-n-mark">R</span>
+          <span>ORIGINAL SERIES · SOFTWARE &amp; AI ENGINEER</span>
         </div>
-        <div class="hero-intro gs-reveal-right">
-          <h1>Rislan Mohamed</h1>
-          <div class="hero-roles">
-            <span class="role-prefix">I'm a &nbsp; </span><span class="role-text" id="roleText"></span><span
-              class="role-cursor">|</span>
-          </div>
-          <p>AI engineer & full-stack developer building intelligent systems across software, security, IoT, and data
-            science.</p>
-          <div class="hero-buttons">
-            <a href="#projects" class="btn-primary magnetic" data-cursor="hover">View Projects</a>
-            <a href="#contact" class="btn-secondary magnetic" data-cursor="hover">Hire Me</a>
-          </div>
+
+        <h1 class="hero-title">RISLAN MOHAMED</h1>
+
+        <div class="hero-meta-strip">
+          <span class="match-score">99% Match</span>
+          <span>Associate Software Engineer</span>
+          <span class="meta-pill">AI / ML</span>
+          <span class="meta-pill">Data Science</span>
+          <span class="meta-pill">Cybersecurity</span>
+          <span class="meta-pill">IoT</span>
+        </div>
+
+        <p class="hero-pitch">
+          Associate Software Engineer at UNIX-NET-TECHNOLOGIES &amp; BSc (Hons) AI &amp; Data Science scholar
+          (Goldsmiths) building production web systems, deep learning classifiers, and context-aware BI platforms.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-play" id="playShowreelBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3" />
+            </svg>
+            Play Showreel
+          </button>
+          <button type="button" class="btn-info" id="moreInfoBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            More Info
+          </button>
+          <a href="#following-project" class="btn-accent-outline">
+            Currently Building: AI-Powered Self-Service BI Platform
+          </a>
         </div>
       </div>
 
-      <div class="scroll-indicator">
-        Scroll
-        <div class="scroll-line"></div>
-      </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="container">
-      <div class="section-header gs-reveal-up">
-        <h2 class="section-title">Overview</h2>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-image gs-reveal-up">
-          <img src="assets/ri.png" alt="AI and Data Science Concept" loading="lazy">
-        </div>
-        <div class="about-content gs-reveal-up" data-delay="0.2">
-          <p>Results-driven Associate Software Engineer with a strong foundation in full-stack development, database
-            management, and IT infrastructure. Pursuing BSc (Hons) Computer Science in AI and Data Science at
-            Goldsmiths, University of London, and HND in Computing (SE) at Pearson College London. Proven track record
-            in delivering scalable software solutions across AI/ML, IoT, and enterprise systems.</p>
-          <p style="color: var(--text-primary); font-weight: 500;">Passionate about leveraging AI and machine learning
-            to solve real-world problems.</p>
-
-          <div style="margin-top:2rem;">
-            <span class="section-subtitle">Location</span>
-            <div class="skill-tag"><i class="fa-solid fa-location-dot"></i> Addalaichchenai, Eastern Province, Sri Lanka
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="container">
-      <div class="section-header gs-reveal-up">
-        <h2 class="section-title">Skills & Expertise</h2>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-card gs-reveal-up">
-          <i class="fa-solid fa-brain skill-icon"></i>
-          <h3 class="skill-title">AI & Machine Learning</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Python</span><span class="skill-tag">TensorFlow</span><span class="skill-tag">Deep
-              Learning</span><span class="skill-tag">Streamlit</span><span class="skill-tag">Claude AI</span><span
-              class="skill-tag">Pandas/NumPy</span><span class="skill-tag">Matplotlib</span><span
-              class="skill-tag">Plotly</span>
-          </div>
-        </div>
-
-        <div class="skill-card gs-reveal-up" data-delay="0.1">
-          <i class="fa-solid fa-laptop-code skill-icon"></i>
-          <h3 class="skill-title">Software Engineering</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Java 21</span><span class="skill-tag">Spring Boot</span><span
-              class="skill-tag">PHP</span><span class="skill-tag">REST API</span><span
-              class="skill-tag">OOP/SOLID</span><span class="skill-tag">MVC</span><span class="skill-tag">Design
-              Patterns</span><span class="skill-tag">DSA</span><span class="skill-tag">Maven/JUnit</span>
-          </div>
-        </div>
-
-        <div class="skill-card gs-reveal-up" data-delay="0.2">
-          <i class="fa-solid fa-microchip skill-icon"></i>
-          <h3 class="skill-title">IoT & Embedded Systems</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">ESP32</span><span class="skill-tag">Arduino IDE</span><span class="skill-tag">RFID
-              RC522</span><span class="skill-tag">IR Sensors</span><span class="skill-tag">LDR Sensor</span><span
-              class="skill-tag">Wi-Fi Comm</span>
-          </div>
-        </div>
-
-        <div class="skill-card gs-reveal-up">
-          <i class="fa-solid fa-pen-ruler skill-icon"></i>
-          <h3 class="skill-title">UI/UX & Frontend</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Figma</span><span class="skill-tag">HTML5/CSS3</span><span
-              class="skill-tag">JavaScript</span><span class="skill-tag">Bootstrap</span><span
-              class="skill-tag">Responsive Design</span><span class="skill-tag">HCD</span><span
-              class="skill-tag">Agile</span><span class="skill-tag">Prototyping</span>
-          </div>
-        </div>
-
-        <div class="skill-card gs-reveal-up" data-delay="0.1">
-          <i class="fa-solid fa-shield-halved skill-icon"></i>
-          <h3 class="skill-title">Cybersecurity & NetSec</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Kali Linux</span><span class="skill-tag">Metasploit</span><span
-              class="skill-tag">MCP</span><span class="skill-tag">CVE RAG</span><span class="skill-tag">Penetration
-              Testing</span><span class="skill-tag">VLANs/Subnetting</span>
-          </div>
-        </div>
-
-        <div class="skill-card gs-reveal-up" data-delay="0.2">
-          <i class="fa-solid fa-database skill-icon"></i>
-          <h3 class="skill-title">Database & Analytics</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">MySQL</span><span class="skill-tag">phpMyAdmin</span><span
-              class="skill-tag">SQL</span><span class="skill-tag">H2 Database</span><span
-              class="skill-tag">Power BI</span><span class="skill-tag">Data
-              Analytics</span><span class="skill-tag">BI Dashboards</span>
-          </div>
+      <div class="hero-portrait-chip">
+        <img src="profile.png" alt="Rislan Mohamed portrait" />
+        <div>
+          <div class="chip-label">Now Building</div>
+          <div class="chip-text">AI-Powered Self-Service BI Platform (Goldsmiths UOL)</div>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE SECTION -->
-    <section id="experience" class="container">
-      <div class="section-header gs-reveal-up">
-        <h2 class="section-title">Dynamic Experience</h2>
-      </div>
+    <div class="main-catalog">
 
-      <div class="experience-list">
-        <div class="experience-card gs-reveal-up">
-          <div class="timeline-date">Nov 2025 – Present</div>
-          <h3 class="skill-title" style="margin-bottom: 0.5rem;">Associate Software Engineer</h3>
-          <div style="color: var(--accent-glow); margin-bottom: 1rem;"><i class="fa-solid fa-building"></i>
-            UNIX-NET-TECHNOLOGIES</div>
-          <ul class="project-features-list">
-            <li>Responsive web interfaces (HTML, CSS, Bootstrap, JS) – cross-browser</li>
-            <li>Backend PHP, secure server logic</li>
-            <li>MySQL/phpMyAdmin, query optimization</li>
-            <li>Web hosting, DNS, enterprise deployments</li>
-            <li>Testing, debugging, security best practices</li>
-          </ul>
-        </div>
-
-        <div class="experience-card gs-reveal-up" data-delay="0.1">
-          <div class="timeline-date">May 2025 – Present</div>
-          <h3 class="skill-title" style="margin-bottom: 0.5rem;">Website Manager</h3>
-          <div style="color: var(--accent-glow); margin-bottom: 1rem;"><i class="fa-solid fa-store"></i> EuroFresh</div>
-          <ul class="project-features-list">
-            <li>E-commerce grocery management – product listings, inventory</li>
-            <li>Price/stock updates, database reliability</li>
-            <li>Real-time product info accuracy</li>
-          </ul>
-        </div>
-
-        <div class="experience-card gs-reveal-up" data-delay="0.2">
-          <div class="timeline-date">Mar 2025 – Present</div>
-          <h3 class="skill-title" style="margin-bottom: 0.5rem;">Freelance Software Engineer</h3>
-          <div style="color: var(--accent-glow); margin-bottom: 1rem;"><i class="fa-solid fa-laptop-code"></i> Freelance
+      <!-- ====================================================================
+           ROW 1: CONTINUE WATCHING (ONGOING WORK & RECENTLY FOLLOWING PROJECT)
+           ==================================================================== -->
+      <section class="row-section" aria-labelledby="rowContinueTitle">
+        <div class="row-header">
+          <div class="row-title-group">
+            <h2 class="row-title" id="rowContinueTitle">Continue Watching</h2>
+            <span class="row-badge">Active &amp; Recently Following</span>
           </div>
-          <ul class="project-features-list">
-            <li>Custom dev, database systems, networking (VLANs, subnetting)</li>
-            <li>SQL-based DB design, IT infrastructure documentation</li>
-            <li>Solutions for startups, businesses, academic projects</li>
-          </ul>
+          <span class="row-subtitle">Ongoing engineering roles, degree &amp; CM600C final project</span>
         </div>
 
-        <div class="experience-card gs-reveal-up" data-delay="0.3">
-          <div class="timeline-date">2023 – 2025</div>
-          <h3 class="skill-title" style="margin-bottom: 0.5rem;">IT Administrator & Analyzer</h3>
-          <div style="color: var(--accent-glow); margin-bottom: 1rem;"><i class="fa-solid fa-network-wired"></i> Afran
-            Travels & Tours</div>
-          <ul class="project-features-list">
-            <li>99% uptime, IT infrastructure, hardware/software config</li>
-            <li>Network monitoring, cyber threat mitigation</li>
-            <li>User permissions, backups, recovery procedures</li>
-          </ul>
+        <div class="carousel-shell">
+          <button type="button" class="carousel-arrow prev" data-target="trackContinue"
+            aria-label="Scroll Continue Watching left">&#10094;</button>
+          <div class="carousel-track" id="trackContinue"></div>
+          <button type="button" class="carousel-arrow next" data-target="trackContinue"
+            aria-label="Scroll Continue Watching right">&#10095;</button>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- EDUCATION & AI PROJECT -->
-    <section id="education" class="container">
-      <div class="section-header gs-reveal-up">
-        <h2 class="section-title">Education & Key Project</h2>
-      </div>
-
-      <div class="education-grid">
-        <div class="edu-card gs-reveal-up">
-          <h3 class="skill-title">BSc (Hons) Computer Science in AI and Data Science <span
-              style="font-size:1rem;font-weight:400;color:var(--text-tertiary);">(Reading)</span></h3>
-          <p style="color: var(--text-secondary); margin-bottom: 1rem;"><i class="fa-solid fa-university"
-              style="color:var(--accent-glow);"></i> Goldsmiths, University of London</p>
-          <div class="skill-tags" style="margin-bottom: 2rem;">
-            <span class="skill-tag">Artificial Intelligence</span>
-            <span class="skill-tag">Data Science</span>
-            <span class="skill-tag">Machine Learning</span>
-            <span class="skill-tag">Computer Vision</span>
-            <span class="skill-tag">Deep Learning</span>
+      <!-- ====================================================================
+           SPOTLIGHT: EDUCATION & RECENTLY FOLLOWING PROJECT
+           ==================================================================== -->
+      <section class="spotlight-section" id="following-project" aria-labelledby="spotlightTitle">
+        <div class="row-header" style="padding: 0;">
+          <div class="row-title-group">
+            <h2 class="row-title" id="spotlightTitle">Education &amp; Recently Following Project</h2>
+            <span class="row-badge">BSc Final Year Track</span>
           </div>
-
-          <hr style="border: 0; height: 1px; background: var(--border-color); margin: 2rem 0;">
-
-          <h3 class="skill-title">Higher National Diploma (HND) in Computing — SE</h3>
-          <p style="color: var(--text-secondary); margin-bottom: 1rem;"><i class="fa-solid fa-graduation-cap"
-              style="color:var(--accent-glow);"></i> Pearson College London | BCAS Campus · 2024–2026</p>
-          <p>Active member of <strong style="color: var(--text-primary);">BITS (BCAS IT Society)</strong> & Batch
-            Representative.</p>
+          <span class="row-subtitle">Academic foundation &amp; active CM600C research build</span>
         </div>
 
-        <div class="edu-card gs-reveal-up" data-delay="0.2">
-          <div class="project-badge">Key Project</div>
-          <h3 class="skill-title">AI Fabric Identifier</h3>
-          <p style="color: var(--text-secondary); margin-bottom: 1rem;">BCAS Campus · Apr 2025 – Jul 2025</p>
-          <div class="accuracy-badge"><i class="fa-solid fa-microchip"></i> 95.7% Accuracy</div>
-          <ul class="project-features-list" style="margin-top: 1.5rem;">
-            <li>TensorFlow deep learning – cotton % estimation</li>
-            <li>Streamlit web app with real-time verification</li>
-            <li>Confidence visualization, watermarked reports</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- CERTIFICATIONS -->
-    <section id="certifications" class="container">
-      <div class="section-header gs-reveal-up">
-        <h2 class="section-title">Certifications</h2>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-card gs-reveal-up">
-          <i class="fa-solid fa-chart-line skill-icon"></i>
-          <h3 class="skill-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">UniAthena</h3>
-          <p style="color: var(--text-secondary);">Diploma in Data Visualization Using Python <strong>(Score
-              89%)</strong></p>
-        </div>
-        <div class="skill-card gs-reveal-up" data-delay="0.1">
-          <i class="fa-solid fa-robot skill-icon"></i>
-          <h3 class="skill-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">Anthropic</h3>
-          <p style="color: var(--text-secondary);">Claude Code in Action (Feb 2026) <br> <span
-              style="font-size: 0.8rem; color: var(--text-tertiary);">ID: 45g2nmewtct9</span></p>
-        </div>
-        <div class="skill-card gs-reveal-up" data-delay="0.2">
-          <i class="fa-solid fa-shield skill-icon"></i>
-          <h3 class="skill-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">ADBI E-Learning</h3>
-          <p style="color: var(--text-secondary);">Cybersecurity – comprehensive principles & data security tools</p>
-        </div>
-        <div class="skill-card gs-reveal-up" data-delay="0.2">
-          <i class="fa-solid fa-cloud skill-icon"></i>
-          <h3 class="skill-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">Google Cloud</h3>
-          <p style="color: var(--text-secondary);">Google Cloud Computing – Google Cloud
-            Computing Foundations</p>
-        </div>
-
-        <div class="skill-card gs-reveal-up" data-delay="0.3">
-          <i class="fa-solid fa-graduation-cap skill-icon"></i>
-          <h3 class="skill-title" style="font-size: 1.2rem; margin-bottom: 0.5rem;">Simplilearn</h3>
-          <p style="color: var(--text-secondary);">Intro to AI · Cyber Security 101 · Digital Security · UI/UX ·
-            Cloud/ML</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="container">
-      <div class="section-header gs-reveal-up">
-        <h2 class="section-title">Selected Projects</h2>
-      </div>
-
-      <div class="projects-grid">
-        <!-- PROJECT 1 -->
-        <div class="project-card-full gs-reveal-up">
-          <div class="project-badge"><i class="fa-solid fa-flask"></i> Research Project</div>
-          <h3 class="project-title-large">AI-Powered Automated Penetration Testing System</h3>
-          <div class="skill-tags" style="margin-bottom: 2rem;">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">Claude AI</span>
-            <span class="skill-tag">Kali Linux</span>
-            <span class="skill-tag">MCP</span>
-            <span class="skill-tag">DeepSeek</span>
-            <span class="skill-tag">CVE RAG</span>
-          </div>
-
-          <div class="project-details-collapse">
-            <div class="project-details-grid">
-              <div>
-                <h4 class="project-subtitle">Features</h4>
-                <ul class="project-features-list">
-                  <li>Automated vulnerability scanning</li>
-                  <li>CVE enrichment engine</li>
-                  <li>Severity prediction</li>
-                  <li>Remediation recommendations</li>
-                  <li>AI-assisted reporting</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="project-subtitle">Impact</h4>
-                <p class="project-impact-box">Improved vulnerability analysis efficiency through automated CVE
-                  enrichment
-                  and AI-driven severity prediction.</p>
+        <div class="spotlight-grid">
+          <article class="spotlight-card">
+            <span class="card-kicker">Education</span>
+            <div class="edu-item">
+              <h3 class="edu-degree">BSc (Hons) Computer Science in AI and Data Science (Reading)</h3>
+              <p class="edu-inst">Goldsmiths, University of London · BCAS Campus · Aug 2026 – Present</p>
+              <div class="card-tags">
+                <span class="tag-pill">Artificial Intelligence</span>
+                <span class="tag-pill">Data Science</span>
+                <span class="tag-pill">Machine Learning</span>
+                <span class="tag-pill">Computer Vision</span>
+                <span class="tag-pill">Deep Learning</span>
               </div>
             </div>
-            <div class="project-collapse-fade"></div>
-          </div>
-
-          <div class="project-readmore-wrapper">
-            <button class="btn-read-more magnetic" type="button" aria-expanded="false" data-cursor="hover">
-              <span class="btn-text">Read More</span>
-              <i class="fa-solid fa-chevron-down"></i>
-            </button>
-          </div>
-
-          <div class="project-actions" style="margin-top: 1.5rem;">
-            <a href="#" class="btn-primary magnetic" data-cursor="hover"><i class="fa-solid fa-file-lines"></i> Case
-              Study</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-brands fa-github"></i>
-              GitHub</a>
-          </div>
-        </div>
-
-        <!-- PROJECT 2 -->
-        <div class="project-card-full gs-reveal-up">
-          <div class="project-badge"><i class="fa-solid fa-traffic-light"></i> IoT Smart City Project</div>
-          <h3 class="project-title-large">Smart Traffic Management System with Emergency Vehicle Priority</h3>
-          <div class="skill-tags" style="margin-bottom: 2rem;">
-            <span class="skill-tag">ESP32</span>
-            <span class="skill-tag">RFID RC522</span>
-            <span class="skill-tag">IR Sensors</span>
-            <span class="skill-tag">LDR Sensor</span>
-            <span class="skill-tag">Arduino IDE</span>
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">Wi-Fi</span>
-            <span class="skill-tag">IoT</span>
-          </div>
-
-          <div class="project-details-collapse">
-            <div class="project-details-grid">
-              <div>
-                <h4 class="project-subtitle">Features</h4>
-                <ul class="project-features-list">
-                  <li>Real-time traffic density monitoring using IR sensors</li>
-                  <li>Emergency vehicle detection using RFID technology</li>
-                  <li>Automatic traffic signal control based on traffic conditions</li>
-                  <li>Ambulance priority signal management</li>
-                  <li>Vehicle counting and traffic analytics</li>
-                  <li>Automatic street light control using LDR sensor</li>
-                  <li>Live web dashboard monitoring</li>
-                  <li>Emergency alert notifications</li>
-                  <li>Manual traffic signal control through dashboard</li>
-                  <li>Peak traffic hour analysis and reporting</li>
-                  <li>Real-time traffic light status visualization</li>
-                  <li>Two-node ESP32 distributed architecture</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="project-subtitle">Impact</h4>
-                <p class="project-impact-box">Reduces traffic congestion at intersections. Improves ambulance response
-                  time. Reduces energy consumption through smart street lighting. Demonstrates practical Smart City and
-                  IoT implementation.</p>
-
-                <h4 class="project-subtitle" style="margin-top: 1.5rem;">Status</h4>
-                <div class="project-status-grid">
-                  <span class="status-item checked">Hardware Prototype Completed</span>
-                  <span class="status-item checked">Website Dashboard Developed</span>
-                  <span class="status-item checked">Emergency Vehicle Priority Implemented</span>
-                  <span class="status-item checked">Traffic Density Detection Implemented</span>
-                  <span class="status-item checked">Smart Street Lighting Implemented</span>
-                  <span class="status-item checked">Vehicle Analytics Implemented</span>
-                  <span class="status-item checked">Ready for Demonstration</span>
-                </div>
-              </div>
+            <div class="edu-item">
+              <h3 class="edu-degree">Pearson BTEC HND in Computing (Software Engineering)</h3>
+              <p class="edu-inst">Pearson College London · BCAS Campus · Nov 2024 – Jul 2026</p>
+              <p style="font-size: 0.85rem; color: var(--text-secondary);">
+                Batch Representative &amp; active member of <strong style="color: #fff;">BITS (BCAS IT
+                  Society)</strong>. Focus on software architecture, databases, AI/ML, and cybersecurity.
+              </p>
             </div>
-            <div class="project-collapse-fade"></div>
-          </div>
-
-          <div class="project-readmore-wrapper">
-            <button class="btn-read-more magnetic" type="button" aria-expanded="false" data-cursor="hover">
-              <span class="btn-text">Read More</span>
-              <i class="fa-solid fa-chevron-down"></i>
-            </button>
-          </div>
-
-          <div class="project-actions" style="margin-top: 1.5rem; flex-wrap: wrap;">
-            <a href="#" class="btn-primary magnetic" data-cursor="hover"><i class="fa-solid fa-file-lines"></i> Case
-              Study</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-code"></i> Source
-              Code</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-display"></i> Live
-              Dashboard</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-chart-bar"></i>
-              Analytics Report</a>
-          </div>
-        </div>
-
-        <!-- PROJECT 3 -->
-        <div class="project-card-full gs-reveal-up">
-          <div class="project-badge"><i class="fa-solid fa-mobile-screen-button"></i> Government Digital Transformation
-          </div>
-          <h3 class="project-title-large">Mobile-Based Employee Leave Management System for Divisional Secretariats in
-            Sri Lanka</h3>
-          <div class="skill-tags" style="margin-bottom: 2rem;">
-            <span class="skill-tag">Figma</span>
-            <span class="skill-tag">UI/UX Design</span>
-            <span class="skill-tag">Wireframing</span>
-            <span class="skill-tag">Interactive Prototyping</span>
-            <span class="skill-tag">Usability Testing</span>
-            <span class="skill-tag">Mobile-First</span>
-            <span class="skill-tag">HCD</span>
-            <span class="skill-tag">Agile</span>
-          </div>
-
-          <div class="project-details-collapse">
-            <div class="project-details-grid">
-              <div>
-                <h4 class="project-subtitle">Features</h4>
-                <ul class="project-features-list">
-                  <li>Mobile dashboard with leave balance overview</li>
-                  <li>Simple leave application with mobile-friendly form</li>
-                  <li>Calendar-based leave date selection</li>
-                  <li>Leave type selection using dropdown menus</li>
-                  <li>Document attachment for medical leave requests</li>
-                  <li>Real-time leave request submission</li>
-                  <li>Leave approval and rejection workflow</li>
-                  <li>Supervisor comments and decision tracking</li>
-                  <li>Leave history and status tracking</li>
-                  <li>Push notifications and alerts</li>
-                  <li>Role-based access (Employee / Supervisor / Admin)</li>
-                  <li>Secure login with PIN and biometric concept</li>
-                  <li>Color-coded leave status indicators</li>
-                  <li>Search and filtering functionality</li>
-                  <li>Confirmation messages and error handling</li>
-                  <li>Mobile-responsive interface design</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="project-subtitle">Impact</h4>
-                <p class="project-impact-box">Reduces delays in leave approval processes. Improves accessibility for
-                  government employees. Enhances communication between employees and supervisors. Encourages digital
-                  transformation within public sector services. Reduces dependency on paper-based workflows.</p>
-
-                <h4 class="project-subtitle" style="margin-top: 1.5rem;">Status</h4>
-                <div class="project-status-grid">
-                  <span class="status-item checked">User Research Completed</span>
-                  <span class="status-item checked">Persona & Behaviour Analysis Completed</span>
-                  <span class="status-item checked">Empathy Map Developed</span>
-                  <span class="status-item checked">Wireframes Designed</span>
-                  <span class="status-item checked">Interactive Prototype Developed</span>
-                  <span class="status-item checked">Usability Testing Completed</span>
-                  <span class="status-item checked">Multiple Iterations Implemented</span>
-                  <span class="status-item checked">Final UI Evaluation Completed</span>
-                  <span class="status-item checked">Ready for Demonstration</span>
-                </div>
-              </div>
+            <div class="edu-item">
+              <h3 class="edu-degree">GCE Advanced Level (Bio Science) &amp; Ordinary Level</h3>
+              <p class="edu-inst">Addalaichchenai MMV National School · 2018 – 2023</p>
             </div>
-            <div class="project-collapse-fade"></div>
-          </div>
+          </article>
 
-          <div class="project-readmore-wrapper">
-            <button class="btn-read-more magnetic" type="button" aria-expanded="false" data-cursor="hover">
-              <span class="btn-text">Read More</span>
-              <i class="fa-solid fa-chevron-down"></i>
-            </button>
-          </div>
-
-          <div class="project-actions" style="margin-top: 1.5rem; flex-wrap: wrap;">
-            <a href="#" class="btn-primary magnetic" data-cursor="hover"><i class="fa-solid fa-file-lines"></i> Case
-              Study</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-pen-ruler"></i> UI
-              Prototype</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-mobile-screen"></i>
-              Interactive Design</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-flask"></i> Usability
-              Testing</a>
-          </div>
-        </div>
-
-        <!-- PROJECT 4 -->
-        <div class="project-card-full gs-reveal-up">
-          <div class="project-badge"><i class="fa-solid fa-chart-bar"></i> Large Dataset Processing & BI Platform</div>
-          <h3 class="project-title-large">TransitFlow Analytics System</h3>
-          <div class="skill-tags" style="margin-bottom: 2rem;">
-            <span class="skill-tag">Java 21</span>
-            <span class="skill-tag">Spring Boot</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">Streamlit</span>
-            <span class="skill-tag">H2</span>
-            <span class="skill-tag">REST API</span>
-            <span class="skill-tag">Pandas</span>
-            <span class="skill-tag">Plotly</span>
-            <span class="skill-tag">Maven</span>
-            <span class="skill-tag">JUnit 5</span>
-            <span class="skill-tag">Selenium</span>
-            <span class="skill-tag">OOP</span>
-            <span class="skill-tag">SOLID</span>
-            <span class="skill-tag">MVC</span>
-            <span class="skill-tag">DSA</span>
-          </div>
-
-          <div class="project-details-collapse">
-            <div class="project-details-grid">
-              <div>
-                <h4 class="project-subtitle">Features</h4>
-                <ul class="project-features-list">
-                  <li>Large-scale CSV dataset processing (50MB+)</li>
-                  <li>Memory-efficient chunk-based data ingestion</li>
-                  <li>Direct local path dataset loading</li>
-                  <li>Multi-source dataset integration and validation</li>
-                  <li>Automatic duplicate detection and removal</li>
-                  <li>Dead Letter Queue (DLQ) management for faulty records</li>
-                  <li>Revenue analytics and business performance monitoring</li>
-                  <li>Customer segmentation and behavioural analysis</li>
-                  <li>Seasonal demand forecasting and trend analysis</li>
-                  <li>Delivery performance and logistics efficiency analysis</li>
-                  <li>Regional sales and operational performance dashboards</li>
-                  <li>Statistical anomaly detection for business insights</li>
-                  <li>Interactive visual dashboards and charts</li>
-                  <li>PDF and CSV report generation</li>
-                  <li>REST API integration between backend and frontend</li>
-                  <li>Real-time analytics visualization</li>
-                  <li>Role-based modular architecture</li>
-                  <li>Automated testing and validation framework</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="project-subtitle">Impact</h4>
-                <p class="project-impact-box">Enables efficient processing of large e-commerce datasets. Reduces manual
-                  data cleaning effort. Improves business decision-making through analytics. Identifies operational
-                  bottlenecks. Supports enterprise-level software engineering practices with SOLID design patterns.</p>
-
-                <h4 class="project-subtitle" style="margin-top: 1.5rem;">Status</h4>
-                <div class="project-status-grid">
-                  <span class="status-item checked">Requirements Analysis Completed</span>
-                  <span class="status-item checked">System Architecture Designed</span>
-                  <span class="status-item checked">UML Modelling Completed</span>
-                  <span class="status-item checked">OOP Design Implemented</span>
-                  <span class="status-item checked">SOLID Principles Applied</span>
-                  <span class="status-item checked">Design Patterns Integrated</span>
-                  <span class="status-item checked">Large Dataset Processing Module Developed</span>
-                  <span class="status-item checked">Interactive Dashboard Developed</span>
-                  <span class="status-item checked">Automated Testing Implemented</span>
-                  <span class="status-item checked">Performance Optimization Completed</span>
-                  <span class="status-item checked">Documentation Completed</span>
-                  <span class="status-item checked">Ready for Submission</span>
-                </div>
-              </div>
+          <article class="spotlight-card is-featured-following">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+              <span class="card-kicker is-red">Recently Following Project</span>
+              <span style="font-size:0.8rem; color:#46d369; font-weight:700;">Final Research Project · Dec 2026</span>
             </div>
-            <div class="project-collapse-fade"></div>
-          </div>
 
-          <div class="project-readmore-wrapper">
-            <button class="btn-read-more magnetic" type="button" aria-expanded="false" data-cursor="hover">
-              <span class="btn-text">Read More</span>
-              <i class="fa-solid fa-chevron-down"></i>
-            </button>
-          </div>
-
-          <div class="project-actions" style="margin-top: 1.5rem; flex-wrap: wrap;">
-            <a href="#" class="btn-primary magnetic" data-cursor="hover"><i class="fa-solid fa-file-lines"></i> Design
-              Document</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-diagram-project"></i>
-              UML Diagrams</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-brands fa-github"></i> Source
-              Code</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-chart-line"></i>
-              Analytics Dashboard</a>
-          </div>
-        </div>
-
-        <!-- PROJECT 5 -->
-        <div class="project-card-full gs-reveal-up">
-          <div class="project-badge"><i class="fa-solid fa-utensils"></i> Data Analytics & BI Platform</div>
-          <h3 class="project-title-large">Restaurant Data Analysis System</h3>
-          <div class="skill-tags" style="margin-bottom: 2rem;">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">Pandas</span>
-            <span class="skill-tag">NumPy</span>
-            <span class="skill-tag">Matplotlib</span>
-            <span class="skill-tag">Power BI</span>
-            <span class="skill-tag">Data Analytics</span>
-          </div>
-
-          <div class="project-details-collapse">
-            <div class="project-details-grid">
-              <div>
-                <h4 class="project-subtitle">Features</h4>
-                <ul class="project-features-list">
-                  <li>Built a data science-based application to analyse restaurant operations and support data-driven business decision-making</li>
-                  <li>Performed data preprocessing, integration, and analysis to identify service utilization, staff performance, customer trends, customer behaviour, and billing/revenue patterns</li>
-                  <li>Developed interactive visualizations and dashboards to transform raw restaurant data into meaningful business insights and recommendations</li>
-                  <li>Service utilization & table turnover rate analysis</li>
-                  <li>Staff shift productivity and performance benchmarking</li>
-                  <li>Customer dining trends, visit frequency, and behavioural pattern identification</li>
-                  <li>Billing and revenue pattern analysis with peak-hour sales tracking</li>
-                </ul>
-              </div>
-              <div>
-                <h4 class="project-subtitle">Impact</h4>
-                <p class="project-impact-box">Transforms raw operational restaurant data into actionable commercial intelligence. Optimizes staff scheduling and table allocation, identifies revenue leakage, and empowers management with interactive BI dashboards for informed strategic decision-making.</p>
-
-                <h4 class="project-subtitle" style="margin-top: 1.5rem;">Status</h4>
-                <div class="project-status-grid">
-                  <span class="status-item checked">Data Preprocessing & Cleaning Completed</span>
-                  <span class="status-item checked">Exploratory Data Analysis (EDA) Completed</span>
-                  <span class="status-item checked">Staff & Service Analytics Implemented</span>
-                  <span class="status-item checked">Customer Behaviour Modeling Completed</span>
-                  <span class="status-item checked">Interactive Visualizations Developed</span>
-                  <span class="status-item checked">Power BI Dashboards Published</span>
-                  <span class="status-item checked">Ready for Demonstration</span>
-                </div>
-              </div>
+            <div>
+              <h3 style="font-size:1.28rem; font-weight:700; line-height:1.3; margin-bottom:0.4rem;">
+                AI-Powered Self-Service Business Intelligence Platform
+              </h3>
+              <p style="font-size:0.88rem; color:var(--text-secondary);">
+                Automated Data Understanding, Reversible Data-Quality Cleaning, Context-Aware English
+                Natural-Language-to-SQL, and Explainable Retail Sales Forecasting for non-technical SMEs.
+              </p>
             </div>
-            <div class="project-collapse-fade"></div>
-          </div>
 
-          <div class="project-readmore-wrapper">
-            <button class="btn-read-more magnetic" type="button" aria-expanded="false" data-cursor="hover">
-              <span class="btn-text">Read More</span>
-              <i class="fa-solid fa-chevron-down"></i>
-            </button>
-          </div>
+            <ul class="following-list">
+              <li><strong>Multi-Format Ingestion:</strong> CSV, Excel &amp; JSON profiling with automated
+                business-column semantics.</li>
+              <li><strong>Safe Text-to-SQL:</strong> LLM schema-aware SQL generation validated via SQLGlot &amp;
+                read-only DuckDB execution.</li>
+              <li><strong>Predictive &amp; Explainable AI:</strong> Random Forest retail sales forecasting compared vs
+                baseline with SHAP explanations.</li>
+              <li><strong>Architecture &amp; Plan:</strong> React.js + Python FastAPI + DuckDB + PostgreSQL · 31-week
+                Agile &amp; CRISP-DM roadmap.</li>
+            </ul>
 
-          <div class="project-actions" style="margin-top: 1.5rem; flex-wrap: wrap;">
-            <a href="#" class="btn-primary magnetic" data-cursor="hover"><i class="fa-solid fa-chart-line"></i> Power BI Dashboard</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-brands fa-github"></i> Source Code</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-file-lines"></i> Case Study</a>
-            <a href="#" class="btn-secondary magnetic" data-cursor="hover"><i class="fa-solid fa-chart-pie"></i> Analytics Report</a>
-          </div>
+            <div class="card-tags">
+              <span class="tag-pill">React.js</span>
+              <span class="tag-pill">FastAPI</span>
+              <span class="tag-pill">DuckDB</span>
+              <span class="tag-pill">PostgreSQL</span>
+              <span class="tag-pill">LLM Text-to-SQL</span>
+              <span class="tag-pill">SQLGlot</span>
+              <span class="tag-pill">Random Forest</span>
+              <span class="tag-pill">SHAP</span>
+            </div>
+
+            <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-top:auto;">
+              <button type="button" class="btn-view-card" data-open-modal="cm600c-bi">Inspect Final Research
+                Project</button>
+              <a href="recent%20following%20project/CM600C%20Project%20Proposal%20Rislan%20Mohamed%20S00000174.pdf"
+                class="nav-cv-btn" style="display:inline-flex;" target="_blank" rel="noopener">View Research Report
+                PDF</a>
+            </div>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- SOFT SKILLS -->
-    <section id="soft-skills" style="padding: 4rem 0; overflow: hidden;">
-      <div class="skills-marquee-wrapper gs-reveal-up">
-        <div class="skills-marquee-track">
-          <!-- First set -->
-          <span class="soft-skill-tag"><i class="fa-solid fa-lightbulb"></i> Problem Solving</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-users"></i> Teamwork</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-clock"></i> Time Management</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-chart-simple"></i> Analytical Thinking</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-crown"></i> Leadership</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-comments"></i> Communication</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-arrows-spin"></i> Adaptability</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-magnifying-glass"></i> Critical Thinking</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-handshake"></i> Collaboration</span>
-          <span class="soft-skill-tag"><i class="fa-solid fa-bolt"></i> Fast Learner</span>
-          <!-- Duplicate for seamless loop -->
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i> Problem Solving</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-users"></i> Teamwork</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-clock"></i> Time Management</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-chart-simple"></i> Analytical Thinking</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-crown"></i> Leadership</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-comments"></i> Communication</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-arrows-spin"></i> Adaptability</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i> Critical Thinking</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-handshake"></i> Collaboration</span>
-          <span class="soft-skill-tag" aria-hidden="true"><i class="fa-solid fa-bolt"></i> Fast Learner</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="container">
-      <div class="contact-section">
-        <div class="contact-content gs-reveal-up">
-          <span class="section-subtitle">Connect</span>
-          <h2 class="section-title" style="margin-bottom: 0;">Let's build something</h2>
-          <a href="mailto:rislanmohammed151@gmail.com" class="contact-email magnetic"
-            data-cursor="hover">contact@rislan</a>
-          <div class="contact-socials">
-            <a href="https://linkedin.com/in/rislan-mohamed" target="_blank" data-cursor="hover"><i
-                class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://github.com/RISLAN-MOH-TM" target="_blank" data-cursor="hover"><i
-                class="fa-brands fa-github"></i></a>
-            <a href="https://wa.me/94754642013" target="_blank" data-cursor="hover"><i
-                class="fa-brands fa-whatsapp"></i></a>
+      <!-- ====================================================================
+           ROW 2: TRENDING NOW (COMMON PROJECTS — ALL 6 BEST PROJECTS)
+           ==================================================================== -->
+      <section class="row-section" id="projects" aria-labelledby="rowTrendingTitle">
+        <div class="row-header">
+          <div class="row-title-group">
+            <h2 class="row-title" id="rowTrendingTitle">Trending Now — Selected Projects</h2>
+            <span class="row-badge">6 Featured Builds</span>
           </div>
+          <span class="row-subtitle">Hover to preview · Click any project for full architecture &amp; results</span>
         </div>
-      </div>
-    </section>
 
+        <div class="carousel-shell">
+          <button type="button" class="carousel-arrow prev" data-target="trackTrending"
+            aria-label="Scroll Selected Projects left">&#10094;</button>
+          <div class="carousel-track" id="trackTrending"></div>
+          <button type="button" class="carousel-arrow next" data-target="trackTrending"
+            aria-label="Scroll Selected Projects right">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ROW 3: TOP 10 SKILLS
+           ==================================================================== -->
+      <section class="row-section" id="skills" aria-labelledby="rowTop10Title">
+        <div class="row-header">
+          <div class="row-title-group">
+            <h2 class="row-title" id="rowTop10Title">Top 10 Skills in Rislan's Stack Today</h2>
+          </div>
+          <span class="row-subtitle">Ranked core engineering, AI/ML, BI &amp; security capabilities</span>
+        </div>
+
+        <div class="carousel-shell">
+          <button type="button" class="carousel-arrow prev" data-target="trackTop10"
+            aria-label="Scroll Top 10 Skills left">&#10094;</button>
+          <div class="carousel-track" id="trackTop10"></div>
+          <button type="button" class="carousel-arrow next" data-target="trackTop10"
+            aria-label="Scroll Top 10 Skills right">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ROW 4: CLIENT WINS & PRODUCTION IMPACT
+           ==================================================================== -->
+      <section class="row-section" id="experience" aria-labelledby="rowWinsTitle">
+        <div class="row-header">
+          <div class="row-title-group">
+            <h2 class="row-title" id="rowWinsTitle">Client Wins &amp; Experience Case Studies</h2>
+          </div>
+          <span class="row-subtitle">Real-world delivery across UNIX-NET, EuroFresh Finland, Afran Travels &amp;
+            Freelance</span>
+        </div>
+
+        <div class="carousel-shell">
+          <button type="button" class="carousel-arrow prev" data-target="trackWins"
+            aria-label="Scroll Client Wins left">&#10094;</button>
+          <div class="carousel-track" id="trackWins"></div>
+          <button type="button" class="carousel-arrow next" data-target="trackWins"
+            aria-label="Scroll Client Wins right">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ROW 5: BEHIND THE SCENES (STORY, CERTS, PROCESS, LEADERSHIP)
+           ==================================================================== -->
+      <section class="row-section" aria-labelledby="rowBtsTitle">
+        <div class="row-header">
+          <div class="row-title-group">
+            <h2 class="row-title" id="rowBtsTitle">Behind The Scenes</h2>
+          </div>
+          <span class="row-subtitle">Story, certifications, engineering workflow &amp; leadership</span>
+        </div>
+
+        <div class="carousel-shell">
+          <button type="button" class="carousel-arrow prev" data-target="trackBts"
+            aria-label="Scroll Behind The Scenes left">&#10094;</button>
+          <div class="carousel-track" id="trackBts"></div>
+          <button type="button" class="carousel-arrow next" data-target="trackBts"
+            aria-label="Scroll Behind The Scenes right">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           ROW 6: PROFESSIONAL REVIEW ACROSS FIELDS (FROM RISLAN'S PERSPECTIVE)
+           ==================================================================== -->
+      <section class="row-section" aria-labelledby="rowReviewsTitle">
+        <div class="row-header">
+          <div class="row-title-group">
+            <h2 class="row-title" id="rowReviewsTitle">Professional Review — Across My Fields</h2>
+            <span class="row-badge">From Rislan's Desk</span>
+          </div>
+          <span class="row-subtitle">How my work is progressing and how I execute across separate engineering
+            domains</span>
+        </div>
+
+        <div class="carousel-shell">
+          <button type="button" class="carousel-arrow prev" data-target="trackReviews"
+            aria-label="Scroll Professional Review left">&#10094;</button>
+          <div class="carousel-track" id="trackReviews"></div>
+          <button type="button" class="carousel-arrow next" data-target="trackReviews"
+            aria-label="Scroll Professional Review right">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           CONTACT CTA BANNER & NETFLIX FOOTER
+           ==================================================================== -->
+      <section class="cta-banner" id="contact" aria-labelledby="ctaHeading">
+        <div class="cta-copy">
+          <h2 id="ctaHeading">Ready to start a new season? Let's talk.</h2>
+          <p>
+            Available for Software Engineering, AI/ML, Data Science, and Business Intelligence roles or freelance
+            builds. Based in Addalaichchenai, Sri Lanka — collaborating globally.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a href="mailto:rislanmohammed151@gmail.com" class="btn-play">Email Rislan</a>
+          <a href="https://wa.me/94754642013" target="_blank" rel="noopener" class="btn-info">WhatsApp</a>
+          <a href="https://linkedin.com/in/rislan-mohamed" target="_blank" rel="noopener"
+            class="btn-accent-outline">LinkedIn</a>
+          <a href="https://github.com/RISLAN-MOH-TM" target="_blank" rel="noopener"
+            class="btn-accent-outline">GitHub</a>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="container">
-    <div class="footer-content gs-reveal-up">
-      <div class="footer-text">
-        <i class="fa-solid fa-copyright"></i> 2026 Rislan Mohamed — AI Engineer Portfolio
+  <footer class="nf-footer">
+    <div class="footer-inner">
+      <p class="footer-top-note">
+        Questions or collaboration ideas? Reach out via <a href="index.html#contact">Contact</a>
+      </p>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#home">Home Billboard</a>
+          <a href="#following-project">Recently Following Project</a>
+          <a href="#projects">Selected Projects</a>
+          <a href="#skills">Top 10 Skills</a>
+        </div>
+        <div class="footer-col">
+          <a href="#experience">Client Wins &amp; Roles</a>
+          <a href="assets/Rislan_Mohamed_CV.pdf" download>Download Resume (PDF)</a>
+          <a href="recent%20following%20project/CM600C%20Project%20Proposal%20Rislan%20Mohamed%20S00000174.pdf"
+            target="_blank" rel="noopener">Final Research Project PDF</a>
+          <a href="#contact">Start a Conversation</a>
+        </div>
+        <div class="footer-col">
+          <a href="https://linkedin.com/in/rislan-mohamed" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/RISLAN-MOH-TM" target="_blank" rel="noopener">GitHub</a>
+          <!-- PLACEHOLDER: Replace with your real Instagram profile URL -->
+          <a href="https://instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank" rel="noopener">Instagram (Update
+            Handle)</a>
+          <a href="https://wa.me/94754642013" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div class="footer-col">
+          <span>Addalaichchenai, Ampara</span>
+          <span>Eastern Province, Sri Lanka</span>
+          <span>Goldsmiths, University of London</span>
+          <span>BCAS Campus · Pearson HND</span>
+        </div>
       </div>
-      <div class="project-badge" style="margin-bottom: 0;">
-        <i class="fa-solid fa-bolt"></i> AI/ML Edge
+
+      <div class="footer-bottom">
+        <span class="service-code-btn">Portfolio Edition 2026 · Single-File Vanilla Stack</span>
+        <span>&copy; 2026 Rislan Mohamed. All rights reserved.</span>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js" crossorigin="anonymous"></script>
-  <script src="script.js"></script>
+  <!-- ========================================================================
+       DETAIL MODAL (PROJECTS, EXPERIENCE, SKILLS, CM600C)
+       ======================================================================== -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close details modal">&times;</button>
+
+      <div class="modal-banner" id="modalBanner">
+        <div class="modal-banner-content">
+          <span class="card-kicker is-red" id="modalBadge">Project</span>
+          <h2 class="modal-banner-title" id="modalTitle">Project Title</h2>
+          <div class="hero-meta-strip" id="modalMeta"></div>
+        </div>
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-two-col">
+          <div>
+            <h3 class="modal-block-title">Overview &amp; Key Capabilities</h3>
+            <p id="modalDesc" style="font-size:0.94rem; color:#e6e6e6; margin-bottom:1rem;"></p>
+            <ul class="following-list" id="modalFeatures"></ul>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:1.1rem;">
+            <div>
+              <h3 class="modal-block-title">Results &amp; Impact</h3>
+              <p id="modalImpact"
+                style="font-size:0.88rem; color:var(--text-secondary); background:#121212; padding:0.85rem; border-radius:6px; border:1px solid rgba(255,255,255,0.08);">
+              </p>
+            </div>
+            <div>
+              <h3 class="modal-block-title">Tech &amp; Tools</h3>
+              <div class="card-tags" id="modalTags"></div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="modal-block-title">Screenshots &amp; Visual Previews</h3>
+          <div class="modal-screenshots" id="modalScreenshots"></div>
+        </div>
+
+        <div class="modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SHOWREEL / MORE INFO MODAL
+       ======================================================================== -->
+  <div class="modal-backdrop" id="showreelModal" role="dialog" aria-modal="true" aria-labelledby="showreelTitle">
+    <div class="modal-dialog" style="max-width:740px;">
+      <button type="button" class="modal-close" id="closeShowreelBtn" aria-label="Close showreel modal">&times;</button>
+      <div class="modal-content" style="padding-top:2rem;">
+        <span class="card-kicker is-red">Showreel Preview</span>
+        <h2 class="modal-banner-title" id="showreelTitle" style="margin:0.2rem 0 0;">Rislan Mohamed — Engineering Reel
+        </h2>
+        <p style="color:var(--text-secondary); font-size:0.92rem;">
+          <!-- PLACEHOLDER: Replace this interactive reel summary with an embedded <video> or YouTube iframe if you record a video intro -->
+          A rapid highlight reel of Rislan's engineering output across AI/ML, Business Intelligence, IoT Smart City
+          hardware, and Cybersecurity automation.
+        </p>
+
+        <div class="showreel-box">
+          <div class="showreel-highlights">
+            <div class="highlight-tile">
+              <strong>95.7%</strong>
+              <span>TensorFlow Cotton Fabric Classifier Accuracy</span>
+            </div>
+            <div class="highlight-tile">
+              <strong>99%+</strong>
+              <span>Enterprise Systems &amp; Network Uptime Delivered</span>
+            </div>
+            <div class="highlight-tile">
+              <strong>50MB+</strong>
+              <span>Chunked Dataset Pipeline in TransitFlow BI</span>
+            </div>
+            <div class="highlight-tile">
+              <strong>31 Weeks</strong>
+              <span>Active CM600C AI Self-Service BI Build</span>
+            </div>
+          </div>
+          <p style="font-size:0.8rem; color:var(--text-muted);">
+            Tip: Replace this panel in <code>index.html</code> with your MP4
+            <code>&lt;video controls autoplay muted loop&gt;</code> or YouTube embed when ready.
+          </p>
+        </div>
+
+        <div class="modal-links">
+          <a href="#projects" class="btn-play" id="jumpProjectsBtn">Explore All 6 Projects</a>
+          <a href="assets/Rislan_Mohamed_CV.pdf" class="btn-info" download>Download Full CV</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       VANILLA JAVASCRIPT (DATA + CAROUSELS + MODALS)
+       ======================================================================== -->
   <script>
-    // Use DOMContentLoaded instead of window.load so the loader hides
-    // as soon as HTML is parsed — not after every image finishes downloading
-    document.addEventListener('DOMContentLoaded', function () {
-      var loader = document.getElementById('pageLoader');
-      if (loader) {
-        setTimeout(function () {
-          loader.style.opacity = '0';
-          loader.style.visibility = 'hidden';
-          setTimeout(function () { loader.remove(); }, 500);
-        }, 80);
+    (function () {
+      'use strict';
+
+      /* --------------------------------------------------------------------
+         1. PORTFOLIO CATALOG DATA (ALL REAL DETAILS FROM CODEBASE & REPORTS)
+         -------------------------------------------------------------------- */
+      const CATALOG_ITEMS = {
+        'cm600c-bi': {
+          id: 'cm600c-bi',
+          category: 'Recently Following Project',
+          title: 'AI-Powered Self-Service Business Intelligence Platform',
+          timeline: 'Dec 2026 – Present (31-Week Plan)',
+          status: 'Active · Final Research Project',
+          progress: 38,
+          gradient: 'linear-gradient(135deg, #6e060c 0%, #1d1012 100%)',
+          shortDesc: 'Goldsmiths CM600C Final Project: Automated data understanding, reversible data-quality cleaning, context-aware English NL-to-SQL, and SHAP retail forecasting.',
+          desc: 'Designed for SMEs and non-technical users who rely on CSV, Excel, and JSON datasets. The platform profiles schemas, flags quality anomalies with user-approved reversible cleaning, converts plain-English business questions into validated read-only DuckDB SQL, and forecasts retail sales with Random Forest + SHAP explanations.',
+          features: [
+            'CSV, Excel, and JSON upload with automated column semantics & statistical profiling',
+            'Data-quality engine (Python + Great Expectations) for missing values, duplicates, formats & outliers',
+            'Context-aware LLM Natural-Language-to-SQL with SQLGlot parsing and read-only DuckDB execution',
+            'Random Forest retail sales forecasting benchmarked against naïve persistence using MAE & RMSE',
+            'SHAP explainability overlays inside interactive Plotly dashboards'
+          ],
+          impact: 'Empowers non-technical business owners to explore datasets, clean anomalies safely without altering raw files, and obtain transparent descriptive and predictive insights.',
+          tags: ['React.js', 'FastAPI', 'Python', 'DuckDB', 'PostgreSQL', 'LLM Text-to-SQL', 'SQLGlot', 'Random Forest', 'SHAP', 'Plotly'],
+          screenshots: [
+            'PLACEHOLDER: Upload Architecture Diagram / Figure 1 from Final Research Project',
+            'PLACEHOLDER: Upload NL-to-SQL & SHAP Forecasting Dashboard Screenshot'
+          ],
+          links: [
+            { label: 'View Research Report PDF', url: 'recent%20following%20project/CM600C%20Project%20Proposal%20Rislan%20Mohamed%20S00000174.pdf', primary: true },
+            { label: 'GitHub Repo (Add URL)', url: 'https://github.com/RISLAN-MOH-TM', primary: false }
+          ]
+        },
+
+        'pentest-ai': {
+          id: 'pentest-ai',
+          category: 'Research Thesis · Cybersecurity',
+          title: 'AI-Powered Automated Penetration Testing System',
+          timeline: 'Nov 2025 – Jun 2026',
+          status: 'HND Final Thesis · Completed',
+          gradient: 'linear-gradient(135deg, #4b0710 0%, #141923 100%)',
+          shortDesc: 'AI-assisted pentesting pipeline integrating Claude AI, Model Context Protocol (MCP), Kali Linux, and a local CVE RAG engine.',
+          desc: 'Built as my BTEC HND Final Thesis at BCAS Campus. Automates vulnerability scanning orchestration on Kali Linux via MCP, enriches findings with CVSS scores through a local CVE RAG pipeline, predicts severity, and validates classification using Precision, Recall, F1 Score, and Confusion Matrix against DeepSeek-V3.2.',
+          features: [
+            'Automated vulnerability scanning orchestrated via Claude AI & MCP on Kali Linux',
+            'Local CVE Retrieval-Augmented Generation (RAG) engine for CVSS & remediation enrichment',
+            'Severity prediction & structured AI-assisted security reporting',
+            'Evaluated rigorously using Precision, Recall, F1-Score, and Confusion Matrix'
+          ],
+          impact: 'Significantly reduces manual triage time during vulnerability assessments by turning raw scan outputs into contextualized, actionable security reports.',
+          tags: ['Python', 'Claude AI', 'MCP', 'Kali Linux', 'CVE RAG', 'DeepSeek-V3.2'],
+          screenshots: [
+            'PLACEHOLDER: Add Terminal / MCP Agent Pipeline Screenshot',
+            'PLACEHOLDER: Add Precision/Recall & Confusion Matrix Chart'
+          ],
+          links: [
+            { label: 'GitHub Repository (Update URL)', url: 'https://github.com/RISLAN-MOH-TM', primary: true },
+            { label: 'Case Study (Update URL)', url: '#contact', primary: false }
+          ]
+        },
+
+        'fabric-ai': {
+          id: 'fabric-ai',
+          category: 'AI / Computer Vision · E-Commerce',
+          title: 'AI-Powered Fabric Type Identifier for E-Commerce',
+          timeline: 'Apr 2025 – Jul 2025',
+          status: '95.7% Accuracy · Completed',
+          gradient: 'linear-gradient(135deg, #7a121b 0%, #1f1428 100%)',
+          shortDesc: 'TensorFlow deep learning model achieving 95.7% accuracy to detect cotton fabric type and estimate cotton percentage inside a Streamlit verification app.',
+          desc: 'Moved into the Selected Projects catalog as requested: built at BCAS Campus to solve apparel e-commerce quality verification. Uses a TensorFlow deep learning classifier to identify cotton fabric type and estimate cotton composition, wrapped in a real-time Streamlit web application with confidence charts and watermarked verification reports.',
+          features: [
+            'TensorFlow CNN / deep learning classifier achieving 95.7% test accuracy',
+            'Cotton fabric percentage estimation & real-time image verification',
+            'Confidence score visualization with Matplotlib & Scikit-Learn evaluation',
+            'Downloadable watermarked verification reports for e-commerce listings'
+          ],
+          impact: 'Helps apparel sellers verify fabric composition prior to listing, reducing customer disputes and product return rates.',
+          tags: ['Python', 'TensorFlow', 'Streamlit', 'Scikit-Learn', 'NumPy', 'Pandas', 'Matplotlib'],
+          screenshots: [
+            'PLACEHOLDER: Add Streamlit Real-Time Fabric Verification UI Screenshot',
+            'PLACEHOLDER: Add Training Accuracy / Confidence Report Preview'
+          ],
+          links: [
+            { label: 'GitHub Repository (Update URL)', url: 'https://github.com/RISLAN-MOH-TM', primary: true },
+            { label: 'Demo Video / Report (Update URL)', url: '#contact', primary: false }
+          ]
+        },
+
+        'smart-traffic': {
+          id: 'smart-traffic',
+          category: 'IoT Smart City Hardware',
+          title: 'Smart Traffic Management System with Emergency Vehicle Priority',
+          timeline: 'Apr 2026 – Jul 2026',
+          status: 'Hardware + Dashboard Complete',
+          gradient: 'linear-gradient(135deg, #0b3c5d 0%, #141a24 100%)',
+          shortDesc: 'Dual-ESP32 four-way intersection controller with RFID ambulance priority, IR density monitoring, LDR street lighting, and live web dashboard.',
+          desc: 'An end-to-end Smart City IoT prototype using two networked ESP32 microcontrollers, four RFID RC522 readers, four IR traffic sensors, and LDR ambient lighting sensors. Automatically grants immediate green-light priority to ambulances while coordinating opposing lanes and streaming live telemetry to a web dashboard.',
+          features: [
+            'Emergency ambulance detection via RFID RC522 with instant priority green-light switching',
+            'Real-time traffic density sensing & vehicle counting using IR sensors across 4 lanes',
+            'Energy-saving automatic street lighting controlled by LDR sensors',
+            'Live JavaScript web dashboard with manual override, emergency alerts & peak-hour analytics'
+          ],
+          impact: 'Reduces intersection bottlenecks, shortens emergency ambulance response times, and lowers municipal street-lighting energy waste.',
+          tags: ['ESP32', 'RFID RC522', 'IR Sensors', 'LDR Sensor', 'C++ / Arduino IDE', 'JavaScript', 'REST API', 'Wi-Fi IoT'],
+          screenshots: [
+            'PLACEHOLDER: Add Hardware Intersection Prototype Photo',
+            'PLACEHOLDER: Add Live Web Traffic Control Dashboard Screenshot'
+          ],
+          links: [
+            { label: 'Source Code (Update URL)', url: 'https://github.com/RISLAN-MOH-TM', primary: true },
+            { label: 'Live Dashboard Demo (Update URL)', url: '#contact', primary: false }
+          ]
+        },
+
+        'transitflow-bi': {
+          id: 'transitflow-bi',
+          category: 'Enterprise BI & Data Engineering',
+          title: 'TransitFlow Analytics System',
+          timeline: 'Apr 2026 – Jun 2026',
+          status: 'Automated Tests Passing',
+          gradient: 'linear-gradient(135deg, #1b4332 0%, #11181c 100%)',
+          shortDesc: 'Java 21 + Spring Boot & Python Streamlit BI platform processing 50MB+ datasets via chunked ingestion, DLQ fault handling, and forecasting.',
+          desc: 'Built with strict OOP, SOLID principles, and MVC architecture. Combines a Java 21 Spring Boot REST backend (H2 database, JUnit 5, Selenium) with a Python Streamlit/Pandas/Plotly analytics frontend to ingest large-scale transportation and e-commerce CSV datasets with memory-efficient chunking and Dead Letter Queue (DLQ) recovery.',
+          features: [
+            'Memory-efficient chunked ingestion for 50MB+ multi-source CSV datasets',
+            'Automatic duplicate detection & Dead Letter Queue (DLQ) for malformed records',
+            'Revenue analytics, customer segmentation, seasonal demand forecasting & anomaly detection',
+            'PDF/CSV report export + automated JUnit 5, PyTest, and Selenium verification'
+          ],
+          impact: 'Eliminates manual spreadsheet cleaning bottlenecks and brings enterprise-grade reliability and SOLID design patterns to logistics BI.',
+          tags: ['Java 21', 'Spring Boot', 'Python', 'Streamlit', 'H2 Database', 'Pandas', 'Plotly', 'JUnit 5', 'Selenium', 'SOLID'],
+          screenshots: [
+            'PLACEHOLDER: Add TransitFlow UML & System Architecture Diagram',
+            'PLACEHOLDER: Add Streamlit Revenue & Logistics BI Dashboard'
+          ],
+          links: [
+            { label: 'GitHub Repository (Update URL)', url: 'https://github.com/RISLAN-MOH-TM', primary: true },
+            { label: 'Design & UML Docs (Update URL)', url: '#contact', primary: false }
+          ]
+        },
+
+        'gov-leave-ux': {
+          id: 'gov-leave-ux',
+          category: 'GovTech UI/UX & Prototyping',
+          title: 'Mobile Employee Leave Management System (Divisional Secretariats SL)',
+          timeline: '2025',
+          status: 'Prototype & Usability Evaluated',
+          gradient: 'linear-gradient(135deg, #3c1e5a 0%, #181422 100%)',
+          shortDesc: 'Human-Centered Design mobile prototype in Figma modernizing paper-based leave workflows for Sri Lankan Divisional Secretariats.',
+          desc: 'Guided by Agile and Human-Centered Design (HCD), including user research, persona mapping, empathy maps, wireframing, interactive Figma prototyping, and iterative usability testing across Employee, Supervisor, and Admin roles.',
+          features: [
+            'Mobile dashboard with leave balances, calendar picker & medical document attachment',
+            'Multi-role approval workflow (Employee / Supervisor / Admin) with status color indicators',
+            'PIN/biometric login concept, push alerts, search & filtering',
+            'Validated across multiple usability testing iterations'
+          ],
+          impact: 'Replaces slow paper-based leave routing with transparent, accessible mobile approvals for public-sector staff.',
+          tags: ['Figma', 'UI/UX Design', 'Wireframing', 'Interactive Prototyping', 'Usability Testing', 'HCD', 'Agile'],
+          screenshots: [
+            'PLACEHOLDER: Add Figma Mobile Wireframes & Flow Screenshot',
+            'PLACEHOLDER: Add Interactive Prototype & Usability Score Summary'
+          ],
+          links: [
+            { label: 'Figma Prototype (Update URL)', url: '#contact', primary: true },
+            { label: 'UX Case Study (Update URL)', url: '#contact', primary: false }
+          ]
+        },
+
+        'restaurant-bi': {
+          id: 'restaurant-bi',
+          category: 'Data Analytics & Power BI',
+          title: 'Restaurant Data Analysis System',
+          timeline: '2025',
+          status: 'Dashboards Published',
+          gradient: 'linear-gradient(135deg, #6b3b08 0%, #1a1510 100%)',
+          shortDesc: 'Python EDA & Power BI analytics platform uncovering table turnover, staff shift productivity, customer dining patterns, and revenue leaks.',
+          desc: 'Built a data-science pipeline using Pandas, NumPy, and Matplotlib paired with interactive Power BI dashboards to clean raw operational restaurant logs and turn them into commercial intelligence for hospitality management.',
+          features: [
+            'End-to-end data preprocessing, cleaning, and exploratory data analysis (EDA)',
+            'Service utilization, table turnover rate & peak-hour billing pattern analysis',
+            'Staff shift productivity benchmarking & customer visit frequency modeling',
+            'Executive Power BI dashboards with actionable operational recommendations'
+          ],
+          impact: 'Supports data-driven staff scheduling, optimizes table allocation during peak dining hours, and flags revenue leakage.',
+          tags: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Power BI', 'Data Analytics'],
+          screenshots: [
+            'PLACEHOLDER: Add Power BI Executive Dashboard Screenshot',
+            'PLACEHOLDER: Add Python EDA & Peak-Hour Chart'
+          ],
+          links: [
+            { label: 'GitHub Repository (Update URL)', url: 'https://github.com/RISLAN-MOH-TM', primary: true },
+            { label: 'Power BI Report (Update URL)', url: '#contact', primary: false }
+          ]
+        },
+
+        'exp-unixnet': {
+          id: 'exp-unixnet',
+          category: 'Full-Time Engineering Role',
+          title: 'Associate Software Engineer — UNIX-NET-TECHNOLOGIES',
+          timeline: 'Nov 2025 – Present',
+          status: 'Current Role',
+          progress: 85,
+          gradient: 'linear-gradient(135deg, #8b0000 0%, #171717 100%)',
+          shortDesc: 'Developing responsive web apps, secure PHP backends, MySQL optimization, and DNS/enterprise hosting deployments.',
+          desc: 'Shipping client-facing web applications and managing production infrastructure at UNIX-NET-TECHNOLOGIES.',
+          features: [
+            'Cross-browser responsive interfaces using HTML5, CSS3, Bootstrap & JavaScript',
+            'Secure PHP server-side logic & MySQL/phpMyAdmin query optimization',
+            'Domain management, DNS configuration, web hosting & performance tuning',
+            'Testing, debugging & web security hardening'
+          ],
+          impact: 'Delivers fast, reliable, and secure enterprise web deployments for business clients.',
+          tags: ['PHP', 'MySQL', 'JavaScript', 'Bootstrap', 'HTML5/CSS3', 'DNS & Hosting'],
+          screenshots: ['PLACEHOLDER: Add Selected Client Deployment Preview (Optional / NDA Safe)'],
+          links: [{ label: 'Contact Regarding Role', url: '#contact', primary: true }]
+        },
+
+        'exp-eurofresh': {
+          id: 'exp-eurofresh',
+          category: 'E-Commerce Operations',
+          title: 'Website Manager — EuroFresh Finland (Online)',
+          timeline: 'May 2025 – Present (Seasonal)',
+          status: 'Active',
+          progress: 80,
+          gradient: 'linear-gradient(135deg, #104e3b 0%, #141414 100%)',
+          shortDesc: 'Managing online grocery catalog listings, real-time pricing/stock updates, and database accuracy for EuroFresh Finland.',
+          desc: 'Maintaining reliable e-commerce operations and inventory accuracy for an international online grocery platform.',
+          features: [
+            'Product catalog structuring, pricing updates & stock synchronization',
+            'Database integrity checks ensuring accurate customer-facing product data',
+            'Continuous storefront monitoring for smooth seasonal demand'
+          ],
+          impact: 'Ensures accurate live inventory and pricing data across seasonal e-commerce operations.',
+          tags: ['E-Commerce', 'Database Integrity', 'Inventory Management', 'Web Operations'],
+          screenshots: ['PLACEHOLDER: Add EuroFresh Catalog Operations Snapshot'],
+          links: [{ label: 'Let’s Discuss Operations', url: '#contact', primary: true }]
+        },
+
+        'exp-afran': {
+          id: 'exp-afran',
+          category: 'Infrastructure & Security',
+          title: 'IT Administrator & Analyzer — Afran Travels & Tours',
+          timeline: '2023 – 2025',
+          status: '99%+ Uptime Achieved',
+          gradient: 'linear-gradient(135deg, #1d3557 0%, #141414 100%)',
+          shortDesc: 'Administered systems and network infrastructure with 99%+ uptime, cyber threat mitigation, backups, and access control.',
+          desc: 'Owned day-to-day IT infrastructure reliability, security posture, and disaster recovery planning.',
+          features: [
+            'Maintained systems & network infrastructure achieving 99%+ operational uptime',
+            'Enforced cybersecurity policies, user permissions & threat monitoring',
+            'Implemented reliable backup and disaster recovery workflows'
+          ],
+          impact: 'Protected business continuity with 99%+ uptime and structured security governance.',
+          tags: ['Network Security', '99%+ Uptime', 'Backup & Recovery', 'IT Infrastructure'],
+          screenshots: ['PLACEHOLDER: Add Network Topology / Uptime Summary Visual'],
+          links: [{ label: 'View LinkedIn Profile', url: 'https://linkedin.com/in/rislan-mohamed', primary: true }]
+        },
+
+        'exp-freelance': {
+          id: 'exp-freelance',
+          category: 'Independent Consulting',
+          title: 'Freelance Software Engineer & Network Designer',
+          timeline: 'Mar 2025 – Present',
+          status: 'Open for Projects',
+          gradient: 'linear-gradient(135deg, #4a2c0a 0%, #161616 100%)',
+          shortDesc: 'Custom software builds, SQL database architecture, VLANs/subnetting, and technical documentation for startups & SMEs.',
+          desc: 'Partnering directly with startups, businesses, and academic teams to ship tailored software and network designs.',
+          features: [
+            'Custom web & database system development (SQL schema design & optimization)',
+            'Enterprise networking design including VLAN segmentation & subnetting',
+            'Complete technical & IT infrastructure documentation'
+          ],
+          impact: 'Bridges software engineering and practical infrastructure for growing organizations.',
+          tags: ['Full-Stack Dev', 'SQL Design', 'VLANs & Subnetting', 'Consulting'],
+          screenshots: ['PLACEHOLDER: Add Freelance Solution Architecture Visual'],
+          links: [{ label: 'Hire for Freelance Work', url: '#contact', primary: true }]
+        },
+
+        'bsc-goldsmiths': {
+          id: 'bsc-goldsmiths',
+          category: 'Degree in Progress',
+          title: 'BSc (Hons) Computer Science (AI & Data Science)',
+          timeline: 'Aug 2026 – Present',
+          status: 'Goldsmiths, Univ. of London',
+          progress: 65,
+          gradient: 'linear-gradient(135deg, #5c1919 0%, #161616 100%)',
+          shortDesc: 'Top-Up Honours Degree at BCAS Campus affiliated with Goldsmiths, University of London — focusing on AI, ML, and Data Science.',
+          desc: 'Advancing deep technical expertise in machine learning, predictive analytics, data mining, and computer vision, culminating in the CM600C AI-Powered Self-Service BI Platform.',
+          features: [
+            'Machine Learning, Deep Learning, Computer Vision & Data Mining',
+            'Predictive Analytics & Business Decision-Making Systems',
+            'CM600C Final Year Research & Prototype Implementation'
+          ],
+          impact: 'Combines academic AI rigor with production software engineering experience.',
+          tags: ['Goldsmiths', 'Artificial Intelligence', 'Data Science', 'Deep Learning'],
+          screenshots: ['PLACEHOLDER: Add Academic Research / Module Highlights'],
+          links: [{ label: 'View Final Research Project PDF', url: 'recent%20following%20project/CM600C%20Project%20Proposal%20Rislan%20Mohamed%20S00000174.pdf', primary: true }]
+        }
+      };
+
+      /* --------------------------------------------------------------------
+         2. ROW DEFINITIONS
+         -------------------------------------------------------------------- */
+      const CONTINUE_WATCHING_IDS = ['cm600c-bi', 'exp-unixnet', 'bsc-goldsmiths', 'exp-eurofresh'];
+
+      const TRENDING_PROJECT_IDS = [
+        'pentest-ai',
+        'fabric-ai',      // Moved from Key Project into Common Projects as requested!
+        'smart-traffic',
+        'transitflow-bi',
+        'gov-leave-ux',
+        'restaurant-bi'
+      ];
+
+      const TOP_10_SKILLS = [
+        { rank: 1, title: 'Python & AI / ML', desc: 'TensorFlow, Scikit-Learn, Deep Learning, Model Evaluation & Predictive Modeling.', tags: ['Python', 'TensorFlow', 'Scikit-Learn'] },
+        { rank: 2, title: 'LLMs & AI Agents', desc: 'Claude AI, Model Context Protocol (MCP), Text-to-SQL & local CVE RAG pipelines.', tags: ['Claude AI', 'MCP', 'RAG', 'SQLGlot'] },
+        { rank: 3, title: 'Data Analytics & BI', desc: 'Pandas, NumPy, Power BI, DuckDB, Plotly, Streamlit & SHAP explainability.', tags: ['Power BI', 'DuckDB', 'Streamlit'] },
+        { rank: 4, title: 'Java 21 & Spring Boot', desc: 'OOP, SOLID principles, MVC architecture, REST APIs, Maven & Design Patterns.', tags: ['Java 21', 'Spring Boot', 'SOLID'] },
+        { rank: 5, title: 'Full-Stack Web', desc: 'PHP, JavaScript, FastAPI, React.js, HTML5/CSS3, Bootstrap & DNS/Hosting.', tags: ['PHP', 'JavaScript', 'FastAPI'] },
+        { rank: 6, title: 'Databases & SQL', desc: 'MySQL, PostgreSQL, H2 Database, phpMyAdmin, schema modeling & query tuning.', tags: ['MySQL', 'PostgreSQL', 'SQL'] },
+        { rank: 7, title: 'Cybersecurity & NetSec', desc: 'Kali Linux, Penetration Testing, CVE analysis, VLANs, subnetting & hardening.', tags: ['Kali Linux', 'Pentesting', 'NetSec'] },
+        { rank: 8, title: 'IoT & Embedded', desc: 'ESP32 microcontrollers, Arduino IDE, RFID RC522, IR & LDR sensor telemetry.', tags: ['ESP32', 'RFID', 'IoT'] },
+        { rank: 9, title: 'UI/UX & Prototyping', desc: 'Figma wireframing, Human-Centered Design (HCD), Agile & usability testing.', tags: ['Figma', 'HCD', 'Prototyping'] },
+        { rank: 10, title: 'Testing & Engineering Ops', desc: 'JUnit 5, PyTest, Selenium automation, Git/GitHub & CRISP-DM delivery.', tags: ['JUnit 5', 'PyTest', 'Selenium'] }
+      ];
+
+      const CLIENT_WIN_ITEMS = [
+        { modalId: 'fabric-ai', metric: '95.7% Accuracy', title: 'Apparel E-Commerce Verification', desc: 'Reduced potential customer returns with TensorFlow cotton detection & watermarked reports.', tags: ['TensorFlow', 'Streamlit'] },
+        { modalId: 'exp-afran', metric: '99%+ Uptime', title: 'Afran Travels IT Reliability', desc: 'Maintained enterprise network stability, backups, and cyber defense across 2023–2025.', tags: ['NetSec', 'Recovery'] },
+        { modalId: 'exp-unixnet', metric: 'Enterprise Delivery', title: 'UNIX-NET-TECHNOLOGIES', desc: 'Shipped responsive web apps, secure PHP backends, MySQL optimization & DNS hosting.', tags: ['PHP', 'MySQL', 'DNS'] },
+        { modalId: 'exp-eurofresh', metric: 'Live DB Accuracy', title: 'EuroFresh Finland Storefront', desc: 'Managed online grocery catalog, inventory synchronization & pricing accuracy.', tags: ['E-Commerce', 'Catalog'] },
+        { modalId: 'transitflow-bi', metric: '50MB+ Chunked', title: 'TransitFlow High-Volume BI', desc: 'Processed large CSV logs with Dead Letter Queue fault isolation & forecasting.', tags: ['Java 21', 'Spring Boot'] },
+        { modalId: 'exp-freelance', metric: 'Custom Solutions', title: 'Freelance Systems & VLANs', desc: 'Delivered SQL database architectures and segmented networks for startups & SMEs.', tags: ['SQL', 'VLANs'] }
+      ];
+
+      const BTS_ITEMS = [
+        {
+          kicker: 'Origin Story',
+          title: 'Addalaichchenai to Goldsmiths AI',
+          desc: 'From Bio Science A/Ls and IT Administration to reading BSc (Hons) AI & Data Science at Goldsmiths while working full-time as an Associate Software Engineer.',
+          tags: ['Sri Lanka', 'Goldsmiths', 'BCAS']
+        },
+        {
+          kicker: 'Certifications',
+          title: 'Anthropic, UniAthena & Google Cloud',
+          desc: 'Claude Code in Action (Feb 2026 · ID: 45g2nmewtct9), UniAthena Data Visualization (89%), ADBI Cybersecurity, Google Cloud Foundations & Simplilearn.',
+          tags: ['Anthropic', '89% Score', 'Cloud']
+        },
+        {
+          kicker: 'Process',
+          title: 'Agile + CRISP-DM + SOLID',
+          desc: 'Combining iterative Agile software builds with CRISP-DM data-science rigor, automated testing (JUnit 5/PyTest/Selenium), and clean architecture.',
+          tags: ['CRISP-DM', 'Agile', 'SOLID']
+        },
+        {
+          kicker: 'Leadership',
+          title: 'BITS Batch Representative',
+          desc: 'Represented computing cohorts at BCAS IT Society (2025–2026), organizing tech workshops, student-faculty coordination & knowledge sessions.',
+          tags: ['Leadership', 'BITS', 'Mentorship']
+        }
+      ];
+
+      const PROFESSIONAL_REVIEWS = [
+        {
+          field: 'Software Engineering · Current Role',
+          summary: 'At UNIX-NET-TECHNOLOGIES, my daily work focuses on shipping responsive cross-browser interfaces, secure PHP server logic, MySQL query tuning, and reliable DNS and hosting deployments for production clients.',
+          author: 'Full-Stack & Web Delivery',
+          status: 'Active · Nov 2025 – Present'
+        },
+        {
+          field: 'AI, ML & Self-Service BI · Current Research',
+          summary: 'In my CM600C Final Research Project at Goldsmiths, I am executing a 31-week Agile and CRISP-DM roadmap combining automated dataset understanding, SQLGlot-validated DuckDB NL-to-SQL, and SHAP-explained Random Forest forecasting.',
+          author: 'AI & Data Science Track',
+          status: 'In Progress · 31-Week Plan'
+        },
+        {
+          field: 'Cybersecurity & Automated Pentesting',
+          summary: 'For my BTEC HND thesis, I bridged Claude AI, Model Context Protocol (MCP), and Kali Linux with a local CVE RAG pipeline—automating vulnerability enrichment and validating severity predictions with Precision, Recall, and F1 metrics.',
+          author: 'Security & RAG Engineering',
+          status: 'Thesis Completed · Evaluated'
+        },
+        {
+          field: 'Data Engineering & Analytics',
+          summary: 'Across TransitFlow and Restaurant Analytics, I worked with both Java 21 Spring Boot and Python/Power BI—handling 50MB+ chunked CSV pipelines with Dead Letter Queue recovery as well as hospitality revenue and shift dashboards.',
+          author: 'BI & Large-Scale Data',
+          status: 'Production & Test Suites Verified'
+        },
+        {
+          field: 'IoT & Smart City Hardware',
+          summary: 'Working in embedded systems, I wired dual ESP32 controllers with RFID RC522 readers, IR density sensors, and LDR street lighting, streaming live intersection telemetry and ambulance priority overrides to a web dashboard.',
+          author: 'Embedded & Telemetry Systems',
+          status: 'Hardware Prototype Complete'
+        },
+        {
+          field: 'E-Commerce, Infra & UI/UX',
+          summary: 'Beyond coding, I manage live grocery catalog and inventory integrity at EuroFresh Finland, previously maintained 99%+ network uptime at Afran Travels, and designed Human-Centered Figma prototypes for Sri Lankan government leave workflows.',
+          author: 'Operations, NetSec & HCD',
+          status: 'Multi-Domain Execution'
+        }
+      ];
+
+      /* --------------------------------------------------------------------
+         3. RENDER HELPERS
+         -------------------------------------------------------------------- */
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
       }
-    });
+
+      function createCatalogCard(item, showProgress) {
+        const card = document.createElement('article');
+        card.className = 'nf-card';
+        card.tabIndex = 0;
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', 'View details for ' + item.title);
+
+        const isFollowing = item.id === 'cm600c-bi';
+        const tagsHtml = item.tags.slice(0, 4).map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join('');
+        const progressHtml = showProgress && typeof item.progress === 'number'
+          ? `<div class="progress-wrap">
+               <div class="progress-meta"><span>${escapeHtml(item.status)}</span><span>${item.progress}%</span></div>
+               <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:${item.progress}%"></div></div>
+             </div>`
+          : '';
+
+        card.innerHTML = `
+          <div class="card-media">
+            <div class="card-art" style="background:${item.gradient};">
+              <span class="card-kicker ${isFollowing ? 'is-red' : ''}">${escapeHtml(item.category)}</span>
+              <div class="card-art-title">${escapeHtml(item.title)}</div>
+            </div>
+          </div>
+          ${progressHtml}
+          <div class="card-body">
+            <h3 class="card-title">${escapeHtml(item.title)}</h3>
+            <p class="card-desc">${escapeHtml(item.shortDesc)}</p>
+            <div class="card-tags">${tagsHtml}</div>
+            <div class="card-footer-action">
+              <span class="card-meta-note">${escapeHtml(item.timeline)}</span>
+              <span class="btn-view-card">View Project</span>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener('click', () => openDetailModal(item.id));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openDetailModal(item.id);
+          }
+        });
+        return card;
+      }
+
+      function renderRows() {
+        const trackContinue = document.getElementById('trackContinue');
+        CONTINUE_WATCHING_IDS.forEach(id => {
+          if (CATALOG_ITEMS[id]) trackContinue.appendChild(createCatalogCard(CATALOG_ITEMS[id], true));
+        });
+
+        const trackTrending = document.getElementById('trackTrending');
+        TRENDING_PROJECT_IDS.forEach(id => {
+          if (CATALOG_ITEMS[id]) trackTrending.appendChild(createCatalogCard(CATALOG_ITEMS[id], false));
+        });
+
+        const trackTop10 = document.getElementById('trackTop10');
+        TOP_10_SKILLS.forEach(skill => {
+          const el = document.createElement('article');
+          el.className = 'top10-card';
+          el.innerHTML = `
+            <span class="top10-rank" aria-hidden="true">${skill.rank}</span>
+            <div class="top10-box">
+              <div>
+                <span class="card-kicker" style="margin-bottom:0.45rem;">#${skill.rank} Skill</span>
+                <h3>${escapeHtml(skill.title)}</h3>
+              </div>
+              <p>${escapeHtml(skill.desc)}</p>
+              <div class="card-tags">
+                ${skill.tags.map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join('')}
+              </div>
+            </div>
+          `;
+          trackTop10.appendChild(el);
+        });
+
+        const trackWins = document.getElementById('trackWins');
+        CLIENT_WIN_ITEMS.forEach(win => {
+          const card = document.createElement('article');
+          card.className = 'nf-card';
+          card.tabIndex = 0;
+          card.setAttribute('role', 'button');
+          card.innerHTML = `
+            <div class="card-media" style="height:132px;">
+              <div class="card-art" style="background:linear-gradient(135deg, #2b090c 0%, #161616 100%);">
+                <span class="card-kicker is-red">Case Study Win</span>
+                <div class="card-art-title" style="font-size:1.9rem;">${escapeHtml(win.metric)}</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">${escapeHtml(win.title)}</h3>
+              <p class="card-desc">${escapeHtml(win.desc)}</p>
+              <div class="card-tags">${win.tags.map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join('')}</div>
+              <div class="card-footer-action">
+                <span class="card-meta-note">Verified Outcome</span>
+                <span class="btn-view-card">View Case</span>
+              </div>
+            </div>
+          `;
+          card.addEventListener('click', () => openDetailModal(win.modalId));
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openDetailModal(win.modalId);
+            }
+          });
+          trackWins.appendChild(card);
+        });
+
+        const trackBts = document.getElementById('trackBts');
+        BTS_ITEMS.forEach(bts => {
+          const card = document.createElement('article');
+          card.className = 'nf-card';
+          card.innerHTML = `
+            <div class="card-media" style="height:132px;">
+              <div class="card-art" style="background:linear-gradient(135deg, #1e2430 0%, #131313 100%);">
+                <span class="card-kicker">${escapeHtml(bts.kicker)}</span>
+                <div class="card-art-title">${escapeHtml(bts.title)}</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-desc" style="-webkit-line-clamp:4;">${escapeHtml(bts.desc)}</p>
+              <div class="card-tags">${bts.tags.map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join('')}</div>
+            </div>
+          `;
+          trackBts.appendChild(card);
+        });
+
+        const trackReviews = document.getElementById('trackReviews');
+        PROFESSIONAL_REVIEWS.forEach(rev => {
+          const card = document.createElement('article');
+          card.className = 'review-card';
+          card.innerHTML = `
+            <span class="card-kicker is-red">${escapeHtml(rev.field)}</span>
+            <p class="review-quote">${escapeHtml(rev.summary)}</p>
+            <div class="review-author">
+              <div>
+                <strong>${escapeHtml(rev.author)}</strong>
+                <span>${escapeHtml(rev.status)}</span>
+              </div>
+            </div>
+          `;
+          trackReviews.appendChild(card);
+        });
+      }
+
+      /* --------------------------------------------------------------------
+         4. CAROUSEL ARROW CONTROLS
+         -------------------------------------------------------------------- */
+      function initCarousels() {
+        document.querySelectorAll('.carousel-arrow').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const targetId = btn.getAttribute('data-target');
+            const track = document.getElementById(targetId);
+            if (!track) return;
+            const step = Math.max(280, track.clientWidth * 0.78);
+            const dir = btn.classList.contains('next') ? 1 : -1;
+            track.scrollBy({ left: dir * step, behavior: 'smooth' });
+          });
+        });
+      }
+
+      /* --------------------------------------------------------------------
+         5. NAVBAR SCROLL AUTO-HIDE & MOBILE MENU (WINDOWS + MOBILE)
+         -------------------------------------------------------------------- */
+      const navbar = document.getElementById('navbar');
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+
+      function getScrollY() {
+        return Math.max(0, window.pageYOffset || window.scrollY || document.documentElement.scrollTop || 0);
+      }
+
+      let lastScrollY = getScrollY();
+      let scrollTicking = false;
+      const HIDE_START_Y = 80;
+      const SCROLL_DELTA = 6;
+
+      function updateNavbarOnScroll() {
+        scrollTicking = false;
+        const currentY = getScrollY();
+        const delta = currentY - lastScrollY;
+
+        if (currentY > 36) navbar.classList.add('is-scrolled');
+        else navbar.classList.remove('is-scrolled');
+
+        const drawerOpen = mobileDrawer.classList.contains('is-open');
+        const modalOpen = document.body.classList.contains('modal-open');
+
+        if (currentY <= HIDE_START_Y || drawerOpen || modalOpen) {
+          navbar.classList.remove('is-hidden');
+          lastScrollY = currentY;
+          return;
+        }
+
+        if (delta > SCROLL_DELTA) {
+          navbar.classList.add('is-hidden');
+          lastScrollY = currentY;
+        } else if (delta < -SCROLL_DELTA) {
+          navbar.classList.remove('is-hidden');
+          lastScrollY = currentY;
+        }
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          window.requestAnimationFrame(updateNavbarOnScroll);
+        }
+      }, { passive: true });
+
+      function closeMobileDrawer() {
+        mobileDrawer.classList.remove('is-open');
+        hamburgerBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      hamburgerBtn.addEventListener('click', () => {
+        const open = mobileDrawer.classList.toggle('is-open');
+        hamburgerBtn.setAttribute('aria-expanded', String(open));
+        if (open) navbar.classList.remove('is-hidden');
+      });
+
+      mobileDrawer.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          closeMobileDrawer();
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (mobileDrawer.classList.contains('is-open') &&
+          !mobileDrawer.contains(e.target) &&
+          !navbar.contains(e.target)) {
+          closeMobileDrawer();
+        }
+      });
+
+      /* --------------------------------------------------------------------
+         6. DETAIL MODAL & SHOWREEL MODAL
+         -------------------------------------------------------------------- */
+      const detailModal = document.getElementById('detailModal');
+      const showreelModal = document.getElementById('showreelModal');
+      let lastFocusedEl = null;
+
+      function openDetailModal(itemId) {
+        const item = CATALOG_ITEMS[itemId];
+        if (!item) return;
+        lastFocusedEl = document.activeElement;
+
+        document.getElementById('modalBanner').style.background = item.gradient;
+        document.getElementById('modalBadge').textContent = item.category;
+        document.getElementById('modalTitle').textContent = item.title;
+        document.getElementById('modalMeta').innerHTML = `
+          <span class="match-score">${escapeHtml(item.status)}</span>
+          <span class="meta-pill">${escapeHtml(item.timeline)}</span>
+        `;
+        document.getElementById('modalDesc').textContent = item.desc;
+        document.getElementById('modalImpact').textContent = item.impact;
+        document.getElementById('modalFeatures').innerHTML = item.features.map(f => `<li>${escapeHtml(f)}</li>`).join('');
+        document.getElementById('modalTags').innerHTML = item.tags.map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join('');
+        document.getElementById('modalScreenshots').innerHTML = item.screenshots.map(s => `
+          <div class="screenshot-slot">
+            <strong style="color:#d4d4d4;">Visual Slot</strong>
+            <span>${escapeHtml(s)}</span>
+          </div>
+        `).join('');
+        document.getElementById('modalLinks').innerHTML = item.links.map(l => `
+          <a href="${escapeHtml(l.url)}" ${l.url.startsWith('http') || l.url.endsWith('.pdf') ? 'target="_blank" rel="noopener"' : ''} class="${l.primary ? 'btn-play' : 'btn-info'}">
+            ${escapeHtml(l.label)}
+          </a>
+        `).join('');
+
+        detailModal.classList.add('is-open');
+        document.body.classList.add('modal-open');
+        document.getElementById('closeModalBtn').focus();
+      }
+
+      function closeAllModals() {
+        detailModal.classList.remove('is-open');
+        showreelModal.classList.remove('is-open');
+        document.body.classList.remove('modal-open');
+        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') lastFocusedEl.focus();
+      }
+
+      document.getElementById('closeModalBtn').addEventListener('click', closeAllModals);
+      detailModal.addEventListener('click', (e) => { if (e.target === detailModal) closeAllModals(); });
+
+      document.getElementById('playShowreelBtn').addEventListener('click', () => {
+        lastFocusedEl = document.activeElement;
+        showreelModal.classList.add('is-open');
+        document.body.classList.add('modal-open');
+        document.getElementById('closeShowreelBtn').focus();
+      });
+      document.getElementById('closeShowreelBtn').addEventListener('click', closeAllModals);
+      showreelModal.addEventListener('click', (e) => { if (e.target === showreelModal) closeAllModals(); });
+      document.getElementById('jumpProjectsBtn').addEventListener('click', closeAllModals);
+
+      document.getElementById('moreInfoBtn').addEventListener('click', () => openDetailModal('cm600c-bi'));
+
+      document.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => openDetailModal(btn.getAttribute('data-open-modal')));
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeAllModals();
+          closeMobileDrawer();
+        }
+      });
+
+      /* --------------------------------------------------------------------
+         7. BOOTSTRAP
+         -------------------------------------------------------------------- */
+      renderRows();
+      initCarousels();
+    })();
   </script>
+
+  <!--
+  ============================================================================
+  FREE DEPLOYMENT GUIDE (GITHUB PAGES, NETLIFY, OR VERCEL)
+  ============================================================================
+  1. GitHub Pages:
+     - Push index.html, profile.png, and assets/ to a GitHub repository.
+     - Go to Settings -> Pages -> Deploy from branch (main / root).
+  2. Netlify (Drag & Drop):
+     - Visit https://app.netlify.com/drop and drag the portfolio folder onto the page.
+  3. Vercel:
+     - Already configured with vercel.json in this repo — run `npx vercel --prod` or connect via GitHub.
+  ============================================================================
+  -->
 </body>
 
 </html>
