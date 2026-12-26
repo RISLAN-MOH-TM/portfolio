@@ -1356,10 +1356,6 @@
       border: 1px solid var(--dark-border);
       background: #0D111C;
       aspect-ratio: 16 / 10;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 22px;
       position: relative;
       cursor: pointer;
       transition: transform 0.35s var(--ease), border-color 0.35s ease;
@@ -1377,89 +1373,11 @@
       height: 100%;
       object-fit: cover;
       z-index: 0;
-      transition: transform 0.6s var(--ease), filter 0.35s ease;
+      transition: transform 0.6s var(--ease);
     }
 
     .project-visual:hover .pv-bg {
-      transform: scale(1.06);
-    }
-
-    .pv-scrim {
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-    }
-
-    .pv-light .pv-scrim {
-      background: linear-gradient(155deg, rgba(244, 246, 250, 0.86) 0%, rgba(244, 246, 250, 0.72) 55%, rgba(226, 232, 240, 0.88) 100%);
-    }
-
-    .pv-dark .pv-scrim {
-      background: linear-gradient(155deg, rgba(7, 10, 19, 0.84) 0%, rgba(11, 16, 30, 0.68) 55%, rgba(7, 10, 19, 0.88) 100%);
-    }
-
-    .pv-light {
-      background: #F4F5F7;
-      color: #0B0F17;
-    }
-
-    .pv-dark {
-      background: #0B0F19;
-      color: #F8FAFC;
-    }
-
-    .pv-topbar,
-    .pv-center,
-    .pv-bottom {
-      position: relative;
-      z-index: 2;
-    }
-
-    .pv-topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      opacity: 0.72;
-    }
-
-    .pv-center {
-      margin: auto 0;
-    }
-
-    .pv-big {
-      font-family: var(--font-display);
-      font-size: clamp(1.7rem, 3.2vw, 2.5rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-      margin-bottom: 8px;
-    }
-
-    .pv-caption {
-      font-size: 0.84rem;
-      opacity: 0.78;
-      max-width: 360px;
-    }
-
-    .pv-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      opacity: 0.85;
-    }
-
-    .pv-metric {
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--blue);
-      color: #FFFFFF;
-      font-weight: 600;
+      transform: scale(1.04);
     }
 
     .project-kicker {
@@ -4275,19 +4193,6 @@
           row.innerHTML = `
             <div class="project-visual ${p.theme}" data-open-project="${escapeHtml(id)}" role="button" tabindex="0" aria-label="Inspect ${escapeHtml(p.title)}">
               <img class="pv-bg" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.imageAlt || p.title)}" loading="lazy" />
-              <div class="pv-scrim" aria-hidden="true"></div>
-              <div class="pv-topbar">
-                <span>${escapeHtml(p.kicker)}</span>
-                <span>${escapeHtml(p.metric)}</span>
-              </div>
-              <div class="pv-center">
-                <div class="pv-big">${escapeHtml(p.title)}</div>
-                <p class="pv-caption">${escapeHtml(p.shortDesc)}</p>
-              </div>
-              <div class="pv-bottom">
-                <span>${escapeHtml(p.role)}</span>
-                <span class="pv-metric">${escapeHtml(p.metric)}</span>
-              </div>
             </div>
 
             <div>
